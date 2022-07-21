@@ -36,6 +36,9 @@
 		1FB8E77C286EBED00040D1BE /* AppointmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB8E77B286EBED00040D1BE /* AppointmentView.swift */; };
 		1FB90A6E2889416C00A175A1 /* ApiCaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A6D2889416C00A175A1 /* ApiCaller.swift */; };
 		1FB90A712889540600A175A1 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1FB90A732889540600A175A1 /* Localizable.strings */; };
+		1FB90A782889884F00A175A1 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A772889884F00A175A1 /* ProfileViewController.swift */; };
+		1FB90A7A2889886400A175A1 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A792889886400A175A1 /* ProfileViewModel.swift */; };
+		1FB90A7C2889887200A175A1 /* ProfileModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A7B2889887200A175A1 /* ProfileModel.swift */; };
 		1FD62D552887D8A600176486 /* TabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD62D542887D8A600176486 /* TabBarViewController.swift */; };
 		1FD62D592887D96200176486 /* TabBarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD62D582887D96200176486 /* TabBarViewModel.swift */; };
 		1FD62D5B2888088C00176486 /* ViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD62D5A2888088C00176486 /* ViewModels.swift */; };
@@ -75,6 +78,9 @@
 		1FB90A722889540600A175A1 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		1FB90A742889542E00A175A1 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/LaunchScreen.strings; sourceTree = "<group>"; };
 		1FB90A752889542E00A175A1 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		1FB90A772889884F00A175A1 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		1FB90A792889886400A175A1 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		1FB90A7B2889887200A175A1 /* ProfileModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileModel.swift; sourceTree = "<group>"; };
 		1FD62D542887D8A600176486 /* TabBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarViewController.swift; sourceTree = "<group>"; };
 		1FD62D582887D96200176486 /* TabBarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarViewModel.swift; sourceTree = "<group>"; };
 		1FD62D5A2888088C00176486 /* ViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModels.swift; sourceTree = "<group>"; };
@@ -137,6 +143,7 @@
 		1F8BD6EF286B40DD00FC9F77 /* Components */ = {
 			isa = PBXGroup;
 			children = (
+				1FB90A762889883700A175A1 /* Profile */,
 				1FB90A6C2889413600A175A1 /* Api caller */,
 				1FD62D532887D58E00176486 /* Tab Bar */,
 				1FB8E779286D9CCA0040D1BE /* States.swift */,
@@ -241,6 +248,16 @@
 			path = "Api caller";
 			sourceTree = "<group>";
 		};
+		1FB90A762889883700A175A1 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				1FB90A772889884F00A175A1 /* ProfileViewController.swift */,
+				1FB90A792889886400A175A1 /* ProfileViewModel.swift */,
+				1FB90A7B2889887200A175A1 /* ProfileModel.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
 		1FD62D532887D58E00176486 /* Tab Bar */ = {
 			isa = PBXGroup;
 			children = (
@@ -335,7 +352,10 @@
 				1FB8E776286D90F70040D1BE /* CouplesMassage.swift in Sources */,
 				1FB8E77A286D9CCA0040D1BE /* States.swift in Sources */,
 				1FB8E778286D939E0040D1BE /* SwedishMassage.swift in Sources */,
+				1FB90A7A2889886400A175A1 /* ProfileViewModel.swift in Sources */,
+				1FB90A782889884F00A175A1 /* ProfileViewController.swift in Sources */,
 				1FD62D552887D8A600176486 /* TabBarViewController.swift in Sources */,
+				1FB90A7C2889887200A175A1 /* ProfileModel.swift in Sources */,
 				1FD62D592887D96200176486 /* TabBarViewModel.swift in Sources */,
 				1F3000B9286C7FB500404B75 /* AppointmentViewModel.swift in Sources */,
 				1F3000C2286C812600404B75 /* ProviderViewModel.swift in Sources */,

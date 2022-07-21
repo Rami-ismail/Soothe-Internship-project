@@ -52,9 +52,22 @@ class TabBarViewController: UITabBarController {
     
     func setupTabBar(){
         guard let items = self.tabBar.items else {return }
-        for x in 0..<items.count {
-                items[x].image = UIImage(systemName: viewModel.viewcontrollers[x].viewModel.imageName)
+        var counter = 0
+        for vc in viewModel.viewcontrollers {
+            switch vc {
+            case let vc as ViewController:
+                items[counter].image = UIImage(systemName: vc.viewModel.imageName)
+                counter+=1
+            case let vc as ProfileViewController:
+                items[counter].image = UIImage(systemName: vc.viewModel.imageName)
+                counter+=1
+            default : break
+                
             }
+        }
+//        for x in 0..<items.count {
+//                items[x].image = UIImage(systemName: viewModel.viewcontrollers[x].viewModel.imageName)
+//            }
         }
  
    

@@ -8,4 +8,5 @@
 import Foundation
 enum ViewModels {
     case Home (ViewModel)
+    case Profile(ProfileViewModel)
 }
