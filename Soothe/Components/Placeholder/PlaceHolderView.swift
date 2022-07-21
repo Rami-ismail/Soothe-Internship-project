@@ -64,7 +64,7 @@ class PlaceHolderView: UIView {
         btn.layer.cornerRadius = 20
         btn.backgroundColor = .systemRed
         btn.clipsToBounds = true
-        btn.setTitle("Book now", for: .normal)
+        btn.setTitle(NSLocalizedString("PlaceholderView_BUTTONTEXT", comment: ""), for: .normal)
         btn.titleLabel?.textAlignment = .center
         btn.titleLabel?.font = UIFont.systemFont(ofSize: 15)
         btn.addTarget(self, action: #selector(didTapButton), for: .touchUpInside)

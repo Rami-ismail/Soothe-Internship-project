@@ -9,6 +9,6 @@ import Foundation
 
 struct Placeholder{
     var image : String = "calendar"
-    var headline : String = "Nothing on the books...yet"
-    var underline : String = "Wellness and beauty treatments are just a few taps away"
+    var headline : String = NSLocalizedString("Placeholder_headline", comment: "")
+    var underline : String = NSLocalizedString("Placeholder_underline", comment: "")
 }

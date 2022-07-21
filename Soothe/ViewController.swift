@@ -12,7 +12,7 @@ class ViewController: UIViewController {
     init(viewModel:ViewModel) {
         self.viewModel = viewModel
         super.init(nibName: nil, bundle: nil)
-        self.title = "Home"
+        self.title = NSLocalizedString("TabBar_HomeTab_Name", comment: "")
     }
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
@@ -24,7 +24,7 @@ class ViewController: UIViewController {
         lbl.contentMode = .scaleToFill
         lbl.preferredMaxLayoutWidth = 200
         lbl.font = UIFont.boldSystemFont(ofSize: 30)
-        lbl.text = "Upcoming"
+        lbl.text = NSLocalizedString("ViewController_UpcomingSectionHeaderLabel", comment: "")
         return lbl
     }()
     private lazy var CompletedSectionHeaderLabel : UILabel = {
@@ -33,7 +33,7 @@ class ViewController: UIViewController {
         lbl.contentMode = .scaleToFill
         lbl.preferredMaxLayoutWidth = 200
         lbl.font = UIFont.boldSystemFont(ofSize: 30)
-        lbl.text = "Complete"
+        lbl.text = NSLocalizedString("ViewController_CompletedSectionHeaderLabel", comment: "")
         return lbl
     }()
 

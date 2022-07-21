@@ -77,7 +77,7 @@ class AppointmentTableViewCell: UITableViewCell {
         var config = UIButton.Configuration.plain()
         config.baseForegroundColor = .white
         config.cornerStyle = .capsule
-        config.title = "Rate+Review"
+        config.title = NSLocalizedString("AppointmentTableViewCell_Button_Text", comment: "")
         config.attributedTitle?.font = UIFont.systemFont(ofSize: 16)
         var btn = UIButton(configuration: config, primaryAction: nil)
         btn.translatesAutoresizingMaskIntoConstraints = false

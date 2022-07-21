@@ -34,6 +34,8 @@
 		1FB8E778286D939E0040D1BE /* SwedishMassage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB8E777286D939E0040D1BE /* SwedishMassage.swift */; };
 		1FB8E77A286D9CCA0040D1BE /* States.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB8E779286D9CCA0040D1BE /* States.swift */; };
 		1FB8E77C286EBED00040D1BE /* AppointmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB8E77B286EBED00040D1BE /* AppointmentView.swift */; };
+		1FB90A6E2889416C00A175A1 /* ApiCaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A6D2889416C00A175A1 /* ApiCaller.swift */; };
+		1FB90A712889540600A175A1 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1FB90A732889540600A175A1 /* Localizable.strings */; };
 		1FD62D552887D8A600176486 /* TabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD62D542887D8A600176486 /* TabBarViewController.swift */; };
 		1FD62D592887D96200176486 /* TabBarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD62D582887D96200176486 /* TabBarViewModel.swift */; };
 		1FD62D5B2888088C00176486 /* ViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD62D5A2888088C00176486 /* ViewModels.swift */; };
@@ -69,6 +71,10 @@
 		1FB8E777286D939E0040D1BE /* SwedishMassage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwedishMassage.swift; sourceTree = "<group>"; };
 		1FB8E779286D9CCA0040D1BE /* States.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = States.swift; sourceTree = "<group>"; };
 		1FB8E77B286EBED00040D1BE /* AppointmentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentView.swift; sourceTree = "<group>"; };
+		1FB90A6D2889416C00A175A1 /* ApiCaller.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ApiCaller.swift; sourceTree = "<group>"; };
+		1FB90A722889540600A175A1 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		1FB90A742889542E00A175A1 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/LaunchScreen.strings; sourceTree = "<group>"; };
+		1FB90A752889542E00A175A1 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
 		1FD62D542887D8A600176486 /* TabBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarViewController.swift; sourceTree = "<group>"; };
 		1FD62D582887D96200176486 /* TabBarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarViewModel.swift; sourceTree = "<group>"; };
 		1FD62D5A2888088C00176486 /* ViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModels.swift; sourceTree = "<group>"; };
@@ -114,6 +120,7 @@
 		1F8BD6D7286B2E3600FC9F77 /* Soothe */ = {
 			isa = PBXGroup;
 			children = (
+				1FB90A732889540600A175A1 /* Localizable.strings */,
 				1F8BD6EF286B40DD00FC9F77 /* Components */,
 				1F8BD6D8286B2E3600FC9F77 /* AppDelegate.swift */,
 				1F8BD6DA286B2E3600FC9F77 /* SceneDelegate.swift */,
@@ -130,6 +137,7 @@
 		1F8BD6EF286B40DD00FC9F77 /* Components */ = {
 			isa = PBXGroup;
 			children = (
+				1FB90A6C2889413600A175A1 /* Api caller */,
 				1FD62D532887D58E00176486 /* Tab Bar */,
 				1FB8E779286D9CCA0040D1BE /* States.swift */,
 				1F9CE68928755D0C00972CA0 /* TableView */,
@@ -225,6 +233,14 @@
 			path = Massage;
 			sourceTree = "<group>";
 		};
+		1FB90A6C2889413600A175A1 /* Api caller */ = {
+			isa = PBXGroup;
+			children = (
+				1FB90A6D2889416C00A175A1 /* ApiCaller.swift */,
+			);
+			path = "Api caller";
+			sourceTree = "<group>";
+		};
 		1FD62D532887D58E00176486 /* Tab Bar */ = {
 			isa = PBXGroup;
 			children = (
@@ -277,6 +293,7 @@
 			knownRegions = (
 				en,
 				Base,
+				fr,
 			);
 			mainGroup = 1F8BD6CC286B2E3600FC9F77;
 			productRefGroup = 1F8BD6D6286B2E3600FC9F77 /* Products */;
@@ -294,6 +311,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				1F8BD6E8286B2E3900FC9F77 /* LaunchScreen.storyboard in Resources */,
+				1FB90A712889540600A175A1 /* Localizable.strings in Resources */,
 				1F8BD6E5286B2E3900FC9F77 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -313,6 +331,7 @@
 				1F8BD6F5286B475400FC9F77 /* PlaceHolderView.swift in Sources */,
 				1F9CE6992876D74C00972CA0 /* CollectionView.swift in Sources */,
 				1F3000BE286C80B700404B75 /* ProviderModel.swift in Sources */,
+				1FB90A6E2889416C00A175A1 /* ApiCaller.swift in Sources */,
 				1FB8E776286D90F70040D1BE /* CouplesMassage.swift in Sources */,
 				1FB8E77A286D9CCA0040D1BE /* States.swift in Sources */,
 				1FB8E778286D939E0040D1BE /* SwedishMassage.swift in Sources */,
@@ -343,9 +362,20 @@
 			isa = PBXVariantGroup;
 			children = (
 				1F8BD6E7286B2E3900FC9F77 /* Base */,
+				1FB90A742889542E00A175A1 /* fr */,
 			);
 			name = LaunchScreen.storyboard;
 			sourceTree = "<group>";
+		};
+		1FB90A732889540600A175A1 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				1FB90A722889540600A175A1 /* en */,
+				1FB90A752889542E00A175A1 /* fr */,
+			);
+			name = Localizable.strings;
+			path = Soothe;
+			sourceTree = SOURCE_ROOT;
 		};
 /* End PBXVariantGroup section */
 
@@ -354,6 +384,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
@@ -415,6 +446,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
 				CLANG_ANALYZER_NONNULL = YES;
 				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";

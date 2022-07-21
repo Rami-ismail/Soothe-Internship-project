@@ -23,13 +23,17 @@ class AppointmentTableCellViewModel{
         return providers
     }
     var providertitle : String {
-        var title = "with "
+        var title = NSLocalizedString("With_Keyword", comment: "")
         if !providers.isEmpty {
             var counter = 1
             providers.forEach { providerViewModel in
-                counter+=1
-                title.append(contentsOf: providerViewModel.firstName)
-                if (counter == providers.count) {title.append(" and ")} else {title.append(" ")}
+                switch providerViewModel.gender {
+                case .unspecified : ()
+                default : if (counter > 1) {title.append(NSLocalizedString("And_Keyword", comment: "") + providerViewModel.firstName)}
+                    else {title.append(providerViewModel.firstName)}
+                    counter+=1
+                }
+               
             }
         }
         return title

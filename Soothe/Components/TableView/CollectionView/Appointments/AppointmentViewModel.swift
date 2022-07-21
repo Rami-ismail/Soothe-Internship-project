@@ -39,13 +39,13 @@ class AppointmentViewModel{
         return text
     }
     var title : String {
-        var title = "\(massage.name) with "
+        var title = massage.name + NSLocalizedString("With_Keyword", comment: "")
         if (!providers.isEmpty) {
             var counter = 1
             providers.forEach {provider in
                 counter+=1
                 provider.ispending ? title.append("\(provider.gender) Provider") : title.append(provider.firstName)
-                if (counter == providers.count) {title.append(" and ")} else {title.append(" ")}
+                if (counter == providers.count) {title.append(NSLocalizedString("And_Keyword", comment: ""))} else {title.append(" ")}
                 
             }
         }

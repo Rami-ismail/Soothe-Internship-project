@@ -156,13 +156,13 @@ class AppointmentView: UIView {
 
     private func configureAppointementState(){
         switch viewModel.state {
-        case .unbooked : appointementStateLabel.text = "Book"
+        case .unbooked : appointementStateLabel.text = NSLocalizedString("AppointmentView_UNBOOKED_STATE", comment: "")
         case .completed : self.removeFromSuperview()
-        case .confirmed : appointementStateLabel.text = "Confirmed"
+        case .confirmed : appointementStateLabel.text = NSLocalizedString("AppointmentView_CONFIRMED_STATE", comment: "")
         case .confirmedbutprovidermissing :
-            appointementStateLabel.text = "⚠️Confirmed"
+            appointementStateLabel.text = NSLocalizedString("AppointmentView_CONFIRMEDBUTPROVIDERMISSING_STATE", comment: "")
             appointementStateLabel.textColor = .systemOrange
-        case .requested : appointementStateLabel.text = "Requested"
+        case .requested : appointementStateLabel.text = NSLocalizedString("AppointmentView_REQUESTED_STATE", comment: "")
         }
     }
     
