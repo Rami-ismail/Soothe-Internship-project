@@ -7,7 +7,7 @@
 
 import Foundation
 import Combine
-class ViewModel  : ObservableObject{
+class HomeViewModel  : ObservableObject{
     private var cancellables = Set<AnyCancellable>()
     @Published var viewModels :[TableCellViewModel] = []
     var imageName = "house"

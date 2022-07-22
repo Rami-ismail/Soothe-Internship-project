@@ -7,9 +7,9 @@
 
 import UIKit
 import Combine
-class ViewController: UIViewController {
-    @Published var viewModel: ViewModel
-    init(viewModel:ViewModel) {
+class HomeViewController: UIViewController {
+    @Published var viewModel: HomeViewModel
+    init(viewModel:HomeViewModel) {
         self.viewModel = viewModel
         super.init(nibName: nil, bundle: nil)
         self.title = NSLocalizedString("TabBar_HomeTab_Name", comment: "")
@@ -91,7 +91,7 @@ class ViewController: UIViewController {
     }
 }
 
-extension ViewController :UITableViewDataSource, UITableViewDelegate {
+extension HomeViewController :UITableViewDataSource, UITableViewDelegate {
     func numberOfSections(in tableView: UITableView) -> Int {        
         return viewModel.viewModels.count
     }

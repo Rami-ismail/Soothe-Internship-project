@@ -6,7 +6,7 @@
 //
 
 import Foundation
-class AppointmentTableCellViewModel{
+class PastAppointmentTableCellViewModel{
     var model : Appointment
     init(model : Appointment){
         self.model = model

@@ -51,7 +51,7 @@ class TabBarViewController: UITabBarController {
         var counter = 0
         for vc in viewModel.viewcontrollers {
             switch vc {
-            case let vc as ViewController:
+            case let vc as HomeViewController:
                 items[counter].image = UIImage(systemName: vc.viewModel.imageName)
                 counter+=1
             case let vc as ProfileViewController:

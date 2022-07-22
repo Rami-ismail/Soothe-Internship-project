@@ -26,3 +26,7 @@ enum TableCellViewModel {
 enum CollectionCellViewModel{
     case AppointmentViewModel(viewmodels:[AppointmentViewModel])
 }
+enum TabBarViewModels {
+    case Home (HomeViewModel)
+    case Profile(ProfileViewModel)
+}

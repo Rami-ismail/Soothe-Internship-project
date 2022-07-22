@@ -8,7 +8,7 @@
 import Foundation
 import UIKit
 class TabBarViewModel{
-    var viewModels: [ViewModels] = [.Home(.init()),.Profile(.init(model: Profile()))]
+    var viewModels: [TabBarViewModels] = [.Home(.init()),.Profile(.init(model: Profile()))]
     var viewcontrollers : [UIViewController] = []
     func viewModelToViewController(){
         var counter = 0
@@ -16,7 +16,7 @@ class TabBarViewModel{
             if counter != 2 {
                 switch viewmodel{
                 case .Home(let viewModel) :
-                    viewcontrollers.append(ViewController(viewModel: viewModel))
+                    viewcontrollers.append(HomeViewController(viewModel: viewModel))
                 case .Profile(let viewModel):
                     viewcontrollers.append(ProfileViewController(viewModel: viewModel))
                 }

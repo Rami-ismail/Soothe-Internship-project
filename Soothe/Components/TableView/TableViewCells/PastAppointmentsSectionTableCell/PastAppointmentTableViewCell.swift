@@ -7,8 +7,8 @@
 
 import UIKit
 
-class AppointmentTableViewCell: UITableViewCell {
-    var viewModel: AppointmentTableCellViewModel! {
+class PastAppointmentTableViewCell: UITableViewCell {
+    var viewModel: PastAppointmentTableCellViewModel! {
         didSet {
             configureView()
         }
