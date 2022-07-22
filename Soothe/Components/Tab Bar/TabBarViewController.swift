@@ -16,25 +16,25 @@ class TabBarViewController: UITabBarController {
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
     }
-
+    
     override func viewDidLoad() {
         super.viewDidLoad()
         viewModel.viewModelToViewController()
         self.setViewControllers(viewModel.viewcontrollers, animated: true)
         setupViews()
-       
+        
     }
     private lazy var button: UIButton = {
-    var btn = UIButton()
-    btn.backgroundColor = .systemRed
-    btn.setImage(UIImage(systemName: "plus"), for: .normal)
-    btn.imageView?.tintColor = .white
-    btn.frame = CGRect(x:0,y:0,width: 64,height: 64)
-    btn.translatesAutoresizingMaskIntoConstraints = false
-    btn.layer.cornerRadius = btn.frame.width / 2
-    return btn
+        var btn = UIButton()
+        btn.backgroundColor = .systemRed
+        btn.setImage(UIImage(systemName: "plus"), for: .normal)
+        btn.imageView?.tintColor = .white
+        btn.frame = CGRect(x:0,y:0,width: 64,height: 64)
+        btn.translatesAutoresizingMaskIntoConstraints = false
+        btn.layer.cornerRadius = btn.frame.width / 2
+        return btn
     }()
- 
+    
     
     private func setupViews(){
         setupTabBar()
@@ -45,9 +45,9 @@ class TabBarViewController: UITabBarController {
             button.heightAnchor.constraint(equalToConstant: 64),
             button.centerXAnchor.constraint(equalTo: tabBar.centerXAnchor),
             button.centerYAnchor.constraint(equalTo: tabBar.centerYAnchor,constant: -20)
-           
+            
         ])
-     NSLayoutConstraint.activate(buttonconstraints)
+        NSLayoutConstraint.activate(buttonconstraints)
     }
     
     func setupTabBar(){
@@ -65,13 +65,8 @@ class TabBarViewController: UITabBarController {
                 
             }
         }
-//        for x in 0..<items.count {
-//                items[x].image = UIImage(systemName: viewModel.viewcontrollers[x].viewModel.imageName)
-//            }
-        }
- 
-   
-    
+        
     }
+}
 
 
