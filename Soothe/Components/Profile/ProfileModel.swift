@@ -6,9 +6,16 @@
 //
 
 import Foundation
-struct Profile {
-    var firstname:String = "John"
-    var lastname:String = "Doe"
-    var number:String = "+961 76778448"
-    var profileimagename: String = "JohnImage"
+struct Profile:Codable {
+        var name : String=""
+        var username:String=""
+        var email:String=""
+        var address:Adress?
+        //var profileimagename: String = "JohnImage"
+}
+struct Adress : Codable{
+    var street:String
+    var suite:String
+    var city : String
+    var zipcode:String
 }

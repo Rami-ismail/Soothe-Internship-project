@@ -6,22 +6,29 @@
 //
 
 import Foundation
+import Combine
 class ProfileViewModel{
     var model : Profile
+    var observer:AnyCancellable?
     init(model : Profile){
         self.model = model
+        observer = APIcaller.shared.getData(endpoint: .fetchMassageInfo,type: Profile.self)
+            .sink { error in
+                print(error)
+            } receiveValue: { [weak self] value in
+                self?.model = value[0]
+            }
     }
-    var firstname:String {
-        model.firstname
+    var name:String {
+        model.name
     }
-    var lastname:String{
-        model.lastname
+    var username:String{
+        model.username
     }
-    var number:String {
-        model.number
+    var email:String {
+        model.email
     }
-    var profileimagename: String {
-        model.profileimagename
-    }
+    var profileimagename: String = "JohnImage"
+    
     var imageName = "person"
 }

@@ -31,7 +31,7 @@ class ProfileViewController: UIViewController {
         lbl.numberOfLines = 0
         lbl.lineBreakMode = .byWordWrapping
         lbl.contentMode = .scaleAspectFill
-        lbl.text = viewModel.firstname + " " + viewModel.lastname
+        lbl.text = viewModel.name
         lbl.font = UIFont.boldSystemFont(ofSize: 18)
         return lbl
     }()
@@ -43,7 +43,7 @@ class ProfileViewController: UIViewController {
         lbl.lineBreakMode = .byWordWrapping
         lbl.contentMode = .scaleAspectFill
         lbl.font = UIFont.boldSystemFont(ofSize: 18)
-        lbl.text = viewModel.number
+        lbl.text = viewModel.email
         return lbl
     }()
     private lazy var image : UIImageView = {

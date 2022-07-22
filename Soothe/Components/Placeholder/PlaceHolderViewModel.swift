@@ -24,5 +24,6 @@ class PlaceholderViewModel{
     }
     func buttonTap(){
         self.ishidden = true;
-    }
+        }
 }
+

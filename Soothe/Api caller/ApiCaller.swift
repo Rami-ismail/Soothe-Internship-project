@@ -7,35 +7,29 @@
 
 import Foundation
 import Combine
+import Alamofire
 class APIcaller {
     static let shared = APIcaller()
     
     private init(){}
     
-    private var cancellables = Set<AnyCancellable>()
+    var cancellables = Set<AnyCancellable>()
     
-    func getData<T: Decodable>(endpoint: Endpoint, type: T.Type) -> Future<[T], Error> {
-        return Future<[T], Error> {  promise in
-            URLSession.shared.dataTaskPublisher(for: endpoint.urlstring)
-                .map{$0.data}
-                .decode(type: [T].self, decoder: JSONDecoder())
-                .receive(on: RunLoop.main)
+    func getData<T: Decodable>(endpoint: Endpoint, type: T.Type = T.self) -> Future<[T], AFError> {
+        return Future<[T], AFError> {  promise in
+          //  URLSession.shared.dataTaskPublisher(for: endpoint.urlstring)
+            AF.request(endpoint.urlstring)
+                .publishDecodable(type:[T].self,decoder: JSONDecoder())
+                .value()
+                .receive(on: DispatchQueue.main)
                 .sink(receiveCompletion: { (completion) in
-                    if case let .failure(error) = completion {
-                        switch error {
-                        case let decodingError as DecodingError:
-                            promise(.failure(decodingError))
-                        case let apiError as NetworkError:
-                            promise(.failure(apiError))
-                        default:
-                            promise(.failure(NetworkError.unknown))
-                        }
-                    }
+                    print("eyy")
                 }, receiveValue: {
                     promise(.success($0))
+                    print("sucess")
+                    
                 })
                 .store(in: &self.cancellables)
-        }
     }
 }
 
@@ -50,14 +44,13 @@ enum Endpoint{
     case fetchProviderInfo
     var urlstring : URL {
         switch self {
-        case .fetchMassageInfo : return  URL(string: "Sample URL")!
-        case .fetchAppointmentInfo : return URL(string: "Sample URL")!
-        case .fetchProviderInfo : return URL(string: "Sample URL")!
+        case .fetchMassageInfo : return  URL(string: "https://jsonplaceholder.typicode.com/users")!
+        case .fetchAppointmentInfo : return URL(string: "https://jsonplaceholder.typicode.com/users")!
+        case .fetchProviderInfo : return URL(string: "https://jsonplaceholder.typicode.com/users")!
         }
     }
 }
-
-extension NetworkError: LocalizedError {
+/*extension NetworkError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .invalidURL:
@@ -68,4 +61,5 @@ extension NetworkError: LocalizedError {
             return NSLocalizedString("API_CALLER_ERROR_Unknownerror", comment: "Unknown error")
         }
     }
+}*/
 }
