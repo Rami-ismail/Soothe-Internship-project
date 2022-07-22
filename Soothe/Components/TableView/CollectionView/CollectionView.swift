@@ -9,7 +9,7 @@ import UIKit
 import Combine
 class CollectionView: UICollectionView {
     @Published var viewModel: [AppointmentViewModel]!
- {
+    {
         didSet {
             configureView()
         }
@@ -23,7 +23,7 @@ class CollectionView: UICollectionView {
     }
     private var observer: AnyCancellable?
     private func configureView(){
-       observer = $viewModel.sink { [weak self] _ in
+        observer = $viewModel.sink { [weak self] _ in
             self?.reloadData()
         }
     }
@@ -44,5 +44,4 @@ extension CollectionView : UICollectionViewDelegate,UICollectionViewDataSource {
         cell.viewModel = viewModel[indexPath.row]
         return cell
     }
-        
 }

@@ -22,7 +22,6 @@ class TabBarViewController: UITabBarController {
         viewModel.viewModelToViewController()
         self.setViewControllers(viewModel.viewcontrollers, animated: true)
         setupViews()
-        
     }
     private lazy var button: UIButton = {
         var btn = UIButton()
@@ -34,8 +33,6 @@ class TabBarViewController: UITabBarController {
         btn.layer.cornerRadius = btn.frame.width / 2
         return btn
     }()
-    
-    
     private func setupViews(){
         setupTabBar()
         tabBar.addSubview(button)
@@ -45,7 +42,6 @@ class TabBarViewController: UITabBarController {
             button.heightAnchor.constraint(equalToConstant: 64),
             button.centerXAnchor.constraint(equalTo: tabBar.centerXAnchor),
             button.centerYAnchor.constraint(equalTo: tabBar.centerYAnchor,constant: -20)
-            
         ])
         NSLayoutConstraint.activate(buttonconstraints)
     }
@@ -65,8 +61,5 @@ class TabBarViewController: UITabBarController {
                 
             }
         }
-        
     }
 }
-
-

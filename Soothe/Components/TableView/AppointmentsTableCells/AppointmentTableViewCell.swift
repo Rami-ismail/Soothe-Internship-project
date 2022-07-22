@@ -37,8 +37,8 @@ class AppointmentTableViewCell: UITableViewCell {
         return stk
     }()
     private lazy var buttonparentview : UIView = {
-      var view = UIView()
-      return view
+        var view = UIView()
+        return view
     }()
     private lazy var providerView :ProviderView = {
         var providerView = ProviderView()
@@ -51,7 +51,7 @@ class AppointmentTableViewCell: UITableViewCell {
         providerView.translatesAutoresizingMaskIntoConstraints = false
         return providerView
     }()
-
+    
     private lazy var titlelabel:UILabel = {
         var lbl = UILabel()
         lbl.textAlignment = .left
@@ -62,10 +62,10 @@ class AppointmentTableViewCell: UITableViewCell {
         return lbl
     }()
     private lazy var providerLabel: UILabel = {
-       var lbl = UILabel()
-       lbl.numberOfLines = 0
+        var lbl = UILabel()
+        lbl.numberOfLines = 0
         lbl.textAlignment = .left
-       return lbl
+        return lbl
     }()
     private lazy var dateLabel: UILabel = {
         var lbl = UILabel()
@@ -86,7 +86,7 @@ class AppointmentTableViewCell: UITableViewCell {
         btn.titleLabel?.textAlignment = .center
         return btn
     }()
-
+    
     private func configureView(){
         titlelabel.text = viewModel.title
         dateLabel.text = viewModel.datetitle
@@ -103,12 +103,12 @@ class AppointmentTableViewCell: UITableViewCell {
         verticalStackView.addArrangedSubview(providerLabel)
         verticalStackView.addArrangedSubview(dateLabel)
         
-       var horizontalStackViewconstraints = [NSLayoutConstraint]()
+        var horizontalStackViewconstraints = [NSLayoutConstraint]()
         horizontalStackViewconstraints.append(contentsOf: [
-        horizontalStackView.topAnchor.constraint(equalTo: contentView.topAnchor),
-        horizontalStackView.bottomAnchor.constraint(equalTo: contentView.bottomAnchor),
-        horizontalStackView.leadingAnchor.constraint(equalTo: contentView.leadingAnchor),
-        horizontalStackView.trailingAnchor.constraint(equalTo: contentView.trailingAnchor),
+            horizontalStackView.topAnchor.constraint(equalTo: contentView.topAnchor),
+            horizontalStackView.bottomAnchor.constraint(equalTo: contentView.bottomAnchor),
+            horizontalStackView.leadingAnchor.constraint(equalTo: contentView.leadingAnchor),
+            horizontalStackView.trailingAnchor.constraint(equalTo: contentView.trailingAnchor),
         ])
         NSLayoutConstraint.activate(horizontalStackViewconstraints)
         
@@ -116,21 +116,21 @@ class AppointmentTableViewCell: UITableViewCell {
         verticalStackViewconstraints.append(contentsOf: [
             verticalStackView.widthAnchor.constraint(equalTo: horizontalStackView.widthAnchor,multiplier: 0.6),
             verticalStackView.topAnchor.constraint(equalTo: horizontalStackView.topAnchor),
-         ])
-         NSLayoutConstraint.activate(verticalStackViewconstraints)
+        ])
+        NSLayoutConstraint.activate(verticalStackViewconstraints)
         
         var buttonparentconstraints = [NSLayoutConstraint]()
         buttonparentconstraints.append(contentsOf: [
             buttonparentview.widthAnchor.constraint(equalTo: horizontalStackView.widthAnchor,multiplier: 0.2),
-         ])
-         NSLayoutConstraint.activate(buttonparentconstraints)
+        ])
+        NSLayoutConstraint.activate(buttonparentconstraints)
         
         var buttonconstraints = [NSLayoutConstraint]()
         buttonconstraints.append(contentsOf: [
             button.topAnchor.constraint(equalTo: buttonparentview.topAnchor,constant: 35),
             button.trailingAnchor.constraint(equalTo: buttonparentview.trailingAnchor,constant: -10),
             button.bottomAnchor.constraint(equalTo: buttonparentview.bottomAnchor,constant: -35),
-         ])
-         NSLayoutConstraint.activate(buttonconstraints)
-}
+        ])
+        NSLayoutConstraint.activate(buttonconstraints)
+    }
 }

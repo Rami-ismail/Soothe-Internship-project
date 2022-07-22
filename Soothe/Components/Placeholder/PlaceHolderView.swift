@@ -85,14 +85,14 @@ class PlaceHolderView: UIView {
             stackView.centerXAnchor.constraint(equalTo: self.centerXAnchor),
             stackView.centerYAnchor.constraint(equalTo: self.centerYAnchor),
         ])
-     NSLayoutConstraint.activate(stkviewconstraints)
-    
-    var imgviewconstraints = [NSLayoutConstraint]()
-    imgviewconstraints.append(contentsOf: [
-        placeHolderImageView.widthAnchor.constraint(equalToConstant: 100),
-        placeHolderImageView.heightAnchor.constraint(equalToConstant:100),
-    ])
-      NSLayoutConstraint.activate(imgviewconstraints)
+        NSLayoutConstraint.activate(stkviewconstraints)
+        
+        var imgviewconstraints = [NSLayoutConstraint]()
+        imgviewconstraints.append(contentsOf: [
+            placeHolderImageView.widthAnchor.constraint(equalToConstant: 100),
+            placeHolderImageView.heightAnchor.constraint(equalToConstant:100),
+        ])
+        NSLayoutConstraint.activate(imgviewconstraints)
         
         var btnviewconstraints = [NSLayoutConstraint]()
         btnviewconstraints.append(contentsOf: [

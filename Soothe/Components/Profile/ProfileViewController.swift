@@ -25,7 +25,7 @@ class ProfileViewController: UIViewController {
         return stkview
     }()
     private lazy var nameLabel : UILabel = {
-     var lbl = UILabel()
+        var lbl = UILabel()
         lbl.translatesAutoresizingMaskIntoConstraints = false
         lbl.textAlignment = .left
         lbl.numberOfLines = 0
@@ -33,10 +33,10 @@ class ProfileViewController: UIViewController {
         lbl.contentMode = .scaleAspectFill
         lbl.text = viewModel.firstname + " " + viewModel.lastname
         lbl.font = UIFont.boldSystemFont(ofSize: 18)
-     return lbl
+        return lbl
     }()
     private lazy var numberLabel : UILabel = {
-    var lbl = UILabel()
+        var lbl = UILabel()
         lbl.translatesAutoresizingMaskIntoConstraints = false
         lbl.textAlignment = .left
         lbl.numberOfLines = 1
@@ -44,23 +44,23 @@ class ProfileViewController: UIViewController {
         lbl.contentMode = .scaleAspectFill
         lbl.font = UIFont.boldSystemFont(ofSize: 18)
         lbl.text = viewModel.number
-     return lbl
+        return lbl
     }()
     private lazy var image : UIImageView = {
-     var img = UIImageView()
-     img.image = UIImage(named: viewModel.profileimagename)
-     img.frame = CGRect(x:0,y:0,width: 300,height:300)
-     img.layer.cornerRadius = img.frame.width/2
-     img.layer.masksToBounds = false
-     img.clipsToBounds = true
-     return img
+        var img = UIImageView()
+        img.image = UIImage(named: viewModel.profileimagename)
+        img.frame = CGRect(x:0,y:0,width: 300,height:300)
+        img.layer.cornerRadius = img.frame.width/2
+        img.layer.masksToBounds = false
+        img.clipsToBounds = true
+        return img
     }()
     func setupView() {
-         super.viewDidLayoutSubviews()
-         view.addSubview(stackView)
-         stackView.addArrangedSubview(image)
-         stackView.addArrangedSubview(nameLabel)
-         stackView.addArrangedSubview(numberLabel)
+        super.viewDidLayoutSubviews()
+        view.addSubview(stackView)
+        stackView.addArrangedSubview(image)
+        stackView.addArrangedSubview(nameLabel)
+        stackView.addArrangedSubview(numberLabel)
         var stackViewconstraints = [NSLayoutConstraint]()
         stackViewconstraints.append(contentsOf: [
             stackView.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor,constant: 200),
@@ -68,19 +68,17 @@ class ProfileViewController: UIViewController {
             stackView.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor,constant: -200),
             stackView.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor),
         ])
-       NSLayoutConstraint.activate(stackViewconstraints)
+        NSLayoutConstraint.activate(stackViewconstraints)
         var imageconstraints = [NSLayoutConstraint]()
         imageconstraints.append(contentsOf: [
             image.widthAnchor.constraint(equalToConstant: 300),
             image.heightAnchor.constraint(equalToConstant: 300)
         ])
-       NSLayoutConstraint.activate(imageconstraints)
+        NSLayoutConstraint.activate(imageconstraints)
     }
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = .white
         setupView()
-       
-    }
-
+    }    
 }

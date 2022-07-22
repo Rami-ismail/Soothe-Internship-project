@@ -13,44 +13,44 @@ class ViewModel  : ObservableObject{
     var imageName = "house"
     private var completed : [Appointment] = [
         Appointment(state: .requested, massage: SwedishMassage(),
-                                                providers: [
-                                                    Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
-                                                ], datetime: "Mon, Jul 15 @ 9:00 pm"),
+                    providers: [
+                        Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
+                    ], datetime: "Mon, Jul 15 @ 9:00 pm"),
         Appointment(state: .requested, massage: CouplesMassage(),
-                                                providers: [
-                                                    Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
-                                                    Provider(),
-                                                ], datetime: "Mon, Jul 15 @ 9:00 pm"),
+                    providers: [
+                        Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
+                        Provider(),
+                    ], datetime: "Mon, Jul 15 @ 9:00 pm"),
         Appointment(state: .requested, massage: SwedishMassage(),
-                                                providers: [
-                                                    Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
-                                                ], datetime: "Mon, Jul 15 @ 9:00 pm"),
+                    providers: [
+                        Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
+                    ], datetime: "Mon, Jul 15 @ 9:00 pm"),
         Appointment(state: .requested, massage: CouplesMassage(),
-                                                providers: [
-                                                    Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
-                                                    Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
-                                                ], datetime: "Mon, Jul 15 @ 9:00 pm"),
+                    providers: [
+                        Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
+                        Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
+                    ], datetime: "Mon, Jul 15 @ 9:00 pm"),
     ]
     private var upcoming: [Appointment] = [
         Appointment(state: .requested, massage: CouplesMassage(),
-                                                providers: [
-                                                    Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
-                                                    Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
-                                                ], datetime: "Mon, Jul 15 @ 9:00 pm"),
+                    providers: [
+                        Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
+                        Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
+                    ], datetime: "Mon, Jul 15 @ 9:00 pm"),
         Appointment(state: .confirmedbutprovidermissing, massage: CouplesMassage(),
-                                                providers: [
-                                                    Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
-                                                    Provider(),
-                                                ], datetime: "Mon, Jul 15 @ 9:00 pm"),
+                    providers: [
+                        Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
+                        Provider(),
+                    ], datetime: "Mon, Jul 15 @ 9:00 pm"),
         Appointment(state: .requested, massage: SwedishMassage(),
-                                                providers: [
-                                                    Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
-                                                ], datetime: "Mon, Jul 15 @ 9:00 pm"),
+                    providers: [
+                        Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
+                    ], datetime: "Mon, Jul 15 @ 9:00 pm"),
         Appointment(state: .requested, massage: CouplesMassage(),
-                                                providers: [
-                                                    Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
-                                                    Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
-                                                ], datetime: "Mon, Jul 15 @ 9:00 pm"),
+                    providers: [
+                        Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
+                        Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
+                    ], datetime: "Mon, Jul 15 @ 9:00 pm"),
     ]
     var placeholderviewmodel: PlaceholderViewModel = PlaceholderViewModel(model: Placeholder())
     
@@ -86,5 +86,3 @@ class ViewModel  : ObservableObject{
         }
     }
 }
-    
-

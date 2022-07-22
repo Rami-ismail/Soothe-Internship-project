@@ -16,4 +16,3 @@ struct Appointment {
     ]
     var datetime : String = "Mon, Jul 15 @ 9:00 pm" //i'll format it as a date later
 }
-

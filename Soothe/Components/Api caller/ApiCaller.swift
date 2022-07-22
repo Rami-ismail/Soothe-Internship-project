@@ -33,13 +33,11 @@ class APIcaller {
                     }
                 }, receiveValue: {
                     promise(.success($0))
-                    
                 })
                 .store(in: &self.cancellables)
         }
     }
 }
-
 
 enum NetworkError: Error {
     case invalidURL
@@ -71,5 +69,3 @@ extension NetworkError: LocalizedError {
         }
     }
 }
-
-

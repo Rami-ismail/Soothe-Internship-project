@@ -35,7 +35,7 @@ class PlaceholderViewTableCell: UITableViewCell {
         stkView.layoutMargins = UIEdgeInsets(top: 50, left:20 , bottom:50, right: 20)
         return stkView
     }()
-
+    
     private lazy var headlineLabel : UILabel = {
         var headlbl = UILabel()
         headlbl.textAlignment = .center
@@ -69,32 +69,27 @@ class PlaceholderViewTableCell: UITableViewCell {
     @objc func didTapButton(){
         
     }
-
     private func setupView(){
-
         contentView.addSubview(stackView)
         stackView.addArrangedSubview(headlineLabel)
         stackView.addArrangedSubview(underlineLabel)
-        stackView.addArrangedSubview(bookingButton)        
-        
+        stackView.addArrangedSubview(bookingButton)
         var stkviewconstraints = [NSLayoutConstraint]()
         stkviewconstraints.append(contentsOf: [
-           stackView.bottomAnchor.constraint(equalTo: contentView.bottomAnchor,constant: -20),
-           stackView.topAnchor.constraint(equalTo: contentView.topAnchor,constant: 20),
-           stackView.trailingAnchor.constraint(equalTo: contentView.trailingAnchor,constant:  -10),
-           stackView.leadingAnchor.constraint(equalTo: contentView.leadingAnchor,constant: 10)
+            stackView.bottomAnchor.constraint(equalTo: contentView.bottomAnchor,constant: -20),
+            stackView.topAnchor.constraint(equalTo: contentView.topAnchor,constant: 20),
+            stackView.trailingAnchor.constraint(equalTo: contentView.trailingAnchor,constant:  -10),
+            stackView.leadingAnchor.constraint(equalTo: contentView.leadingAnchor,constant: 10)
         ])
-       NSLayoutConstraint.activate(stkviewconstraints)
-        
+        NSLayoutConstraint.activate(stkviewconstraints)
         var buttonconstraints = [NSLayoutConstraint]()
         buttonconstraints.append(contentsOf: [
             bookingButton.heightAnchor.constraint(equalToConstant: 40)
         ])
-       NSLayoutConstraint.activate(buttonconstraints)
-        
+        NSLayoutConstraint.activate(buttonconstraints)
     }
-        private func configureView(){
-            headlineLabel.text = viewModel.headline
-            underlineLabel.text = viewModel.underline
-        }
+    private func configureView(){
+        headlineLabel.text = viewModel.headline
+        underlineLabel.text = viewModel.underline
+    }
 }

@@ -17,8 +17,8 @@ class AppointmentTableCellViewModel{
     var providers : [ProviderViewModel]{
         var providers = [ProviderViewModel]()
         model.providers.forEach({(provider) in
-        let viewmodel = ProviderViewModel(model: provider)
-        providers.append(viewmodel)
+            let viewmodel = ProviderViewModel(model: provider)
+            providers.append(viewmodel)
         })
         return providers
     }
@@ -33,7 +33,7 @@ class AppointmentTableCellViewModel{
                     else {title.append(providerViewModel.firstName)}
                     counter+=1
                 }
-               
+                
             }
         }
         return title

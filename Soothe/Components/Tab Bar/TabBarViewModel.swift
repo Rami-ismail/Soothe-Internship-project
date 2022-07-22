@@ -18,11 +18,11 @@ class TabBarViewModel{
                 case .Home(let viewModel) :
                     viewcontrollers.append(ViewController(viewModel: viewModel))
                 case .Profile(let viewModel):
-                viewcontrollers.append(ProfileViewController(viewModel: viewModel))
+                    viewcontrollers.append(ProfileViewController(viewModel: viewModel))
+                }
+                counter += 1
             }
-            counter += 1
+            
         }
-        
     }
-}
 }
