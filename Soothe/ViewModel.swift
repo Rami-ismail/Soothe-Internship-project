@@ -11,7 +11,7 @@ class ViewModel  : ObservableObject{
     private var cancellables = Set<AnyCancellable>()
     @Published var viewModels :[TableCellViewModel] = []
     var imageName = "house"
-    private var completed : [Appointment] = [
+    private var completed : [Appointment] =  [
         Appointment(state: .requested, massage: SwedishMassage(),
                     providers: [
                         Provider(firstName: "John", lastName: "doe", gender: .male, profileimage: "JohnImage", rating: 4.98, ispending: false),
