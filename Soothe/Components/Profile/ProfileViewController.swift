@@ -49,7 +49,7 @@ class ProfileViewController: UIViewController {
     private lazy var image : UIImageView = {
         var img = UIImageView()
         img.image = UIImage(named: viewModel.profileimagename)
-        img.frame = CGRect(x:0,y:0,width: 300,height:300)
+        img.frame = CGRect(x:0,y:0,width: 200,height:200)
         img.layer.cornerRadius = img.frame.width/2
         img.layer.masksToBounds = false
         img.clipsToBounds = true
@@ -63,16 +63,15 @@ class ProfileViewController: UIViewController {
         stackView.addArrangedSubview(numberLabel)
         var stackViewconstraints = [NSLayoutConstraint]()
         stackViewconstraints.append(contentsOf: [
-            stackView.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor,constant: 200),
             stackView.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor),
-            stackView.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor,constant: -200),
+            stackView.centerYAnchor.constraint(equalTo: view.centerYAnchor),
             stackView.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor),
         ])
         NSLayoutConstraint.activate(stackViewconstraints)
         var imageconstraints = [NSLayoutConstraint]()
         imageconstraints.append(contentsOf: [
-            image.widthAnchor.constraint(equalToConstant: 300),
-            image.heightAnchor.constraint(equalToConstant: 300)
+            image.widthAnchor.constraint(equalToConstant: 200),
+            image.heightAnchor.constraint(equalToConstant: 200)
         ])
         NSLayoutConstraint.activate(imageconstraints)
     }
