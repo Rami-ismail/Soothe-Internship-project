@@ -64,7 +64,7 @@ class HomeViewModel  : ObservableObject{
             upcoming.forEach { Appointment in
                 collectionviewmodel.append(AppointmentViewModel(model: Appointment))
             }
-            viewModels.append(.collectionViewModel(viewmodels: collectionviewmodel))
+            viewModels.append(.collectionViewModel(viewmodel: collectionviewmodel))
             viewModels.append(.pastAppointementTableCellViewModel(viewmodels: appointmentviewmodels))
         }
         else if (completed.isEmpty && !upcoming.isEmpty){

@@ -40,8 +40,8 @@ extension CollectionView : UICollectionViewDelegate,UICollectionViewDataSource {
         return viewModel.count
     }
     func collectionView(_ collectionView: UICollectionView, cellForItemAt indexPath: IndexPath) -> UICollectionViewCell {
-        let cell = self.dequeueReusableCell(withReuseIdentifier: UpcomingAppointmentsCollectionViewCell.reuseIdentifier, for: indexPath) as! UpcomingAppointmentsCollectionViewCell
-        cell.viewModel = viewModel[indexPath.row]
-        return cell
-    }
+            let cell = self.dequeueReusableCell(withReuseIdentifier: UpcomingAppointmentsCollectionViewCell.reuseIdentifier, for: indexPath) as! UpcomingAppointmentsCollectionViewCell
+            cell.viewModel = viewModel[indexPath.row]
+            return cell
+        }
 }
