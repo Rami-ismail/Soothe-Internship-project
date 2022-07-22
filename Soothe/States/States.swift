@@ -19,7 +19,7 @@ enum ProviderState {
 }
 enum TableCellViewModel {
     case collectionViewModel(viewmodels:[AppointmentViewModel])
-    case pastAppointementTableCellViewModel(viewmodels:[AppointmentTableCellViewModel])
+    case pastAppointementTableCellViewModel(viewmodels:[PastAppointmentTableCellViewModel])
     case upcomingAppointmentTableCellViewModel(viewModels:[AppointmentViewModel])
     case placeholder(viewmodel: PlaceholderViewModel)
 }

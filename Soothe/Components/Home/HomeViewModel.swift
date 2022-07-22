@@ -56,10 +56,10 @@ class HomeViewModel  : ObservableObject{
     
     func generateViewmodelsFromModels(){
         if (!completed.isEmpty && !upcoming.isEmpty){
-            var appointmentviewmodels:[AppointmentTableCellViewModel] = []
+            var appointmentviewmodels:[PastAppointmentTableCellViewModel] = []
             var collectionviewmodel : [AppointmentViewModel] = []
             completed.forEach { Appointment in
-                appointmentviewmodels.append(AppointmentTableCellViewModel(model: Appointment))
+                appointmentviewmodels.append(PastAppointmentTableCellViewModel(model: Appointment))
             }
             upcoming.forEach { Appointment in
                 collectionviewmodel.append(AppointmentViewModel(model: Appointment))
@@ -76,9 +76,9 @@ class HomeViewModel  : ObservableObject{
             
         }
         else if (!completed.isEmpty && upcoming.isEmpty){
-            var appointmentviewmodels:[AppointmentTableCellViewModel] = []
+            var appointmentviewmodels:[PastAppointmentTableCellViewModel] = []
             completed.forEach { Appointment in
-                appointmentviewmodels.append(AppointmentTableCellViewModel(model: Appointment))
+                appointmentviewmodels.append(PastAppointmentTableCellViewModel(model: Appointment))
             }
             viewModels.append(.placeholder(viewmodel: placeholderviewmodel))
             viewModels.append(.pastAppointementTableCellViewModel(viewmodels: appointmentviewmodels))

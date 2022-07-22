@@ -40,7 +40,7 @@ class HomeViewController: UIViewController {
     private lazy var tableview : UITableView = {
         let table = UITableView(frame:.zero ,style: .grouped )
         table.register(CollectionTableViewCell.self, forCellReuseIdentifier: CollectionTableViewCell.reuseIdentifier)
-        table.register(AppointmentTableViewCell.self, forCellReuseIdentifier: AppointmentTableViewCell.reuseIdentifier)
+        table.register(PastAppointmentTableViewCell.self, forCellReuseIdentifier: PastAppointmentTableViewCell.reuseIdentifier)
         table.register(UpcomingAppointmentTableViewCell.self,forCellReuseIdentifier: UpcomingAppointmentTableViewCell.reuseIdentifier)
         table.register(PlaceholderViewTableCell.self,forCellReuseIdentifier: PlaceholderViewTableCell.reuseIdentifier)
         table.dataSource = self
@@ -109,7 +109,7 @@ extension HomeViewController :UITableViewDataSource, UITableViewDelegate {
         switch viewModel.viewModels[indexPath.section] {
         case .pastAppointementTableCellViewModel(let viewmodels) :
             let viewmodel = viewmodels[indexPath.row]
-            let cell = tableview.dequeueReusableCell(withIdentifier: AppointmentTableViewCell.reuseIdentifier, for: indexPath) as! AppointmentTableViewCell
+            let cell = tableview.dequeueReusableCell(withIdentifier: PastAppointmentTableViewCell.reuseIdentifier, for: indexPath) as! PastAppointmentTableViewCell
             cell.viewModel = viewmodel
             return cell
         case .collectionViewModel(let viewmodels) :
