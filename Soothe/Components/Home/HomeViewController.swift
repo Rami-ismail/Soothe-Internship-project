@@ -8,7 +8,7 @@
 import UIKit
 import Combine
 class HomeViewController: UIViewController {
-    @Published var viewModel: HomeViewModel
+    private var viewModel: HomeViewModel
     init(viewModel:HomeViewModel) {
         self.viewModel = viewModel
         super.init(nibName: nil, bundle: nil)

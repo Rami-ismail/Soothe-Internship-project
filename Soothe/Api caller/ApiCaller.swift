@@ -15,51 +15,46 @@ class APIcaller {
     
     var cancellables = Set<AnyCancellable>()
     
-    func getData<T: Decodable>(endpoint: Endpoint, type: T.Type = T.self) -> Future<[T], AFError> {
-        return Future<[T], AFError> {  promise in
-          //  URLSession.shared.dataTaskPublisher(for: endpoint.urlstring)
-            AF.request(endpoint.urlstring)
-                .publishDecodable(type:[T].self,decoder: JSONDecoder())
+    func getData<T: Decodable>(endpoint: FetchEndpoint, type: T.Type = T.self) -> Future<T, AFError> {
+        return Future<T, AFError> {  promise in
+            AF.request(endpoint.urlstring,method: .get)
+                .publishDecodable(type:T.self,decoder: JSONDecoder())
                 .value()
                 .receive(on: DispatchQueue.main)
                 .sink(receiveCompletion: { (completion) in
-                    print("eyy")
+                    print("request completed")
                 }, receiveValue: {
                     promise(.success($0))
-                    print("sucess")
-                    
                 })
                 .store(in: &self.cancellables)
     }
 }
-
-enum NetworkError: Error {
-    case invalidURL
-    case responseError
-    case unknown
-}
-enum Endpoint{
-    case fetchMassageInfo
+ 
+enum FetchEndpoint{
+    case fetchUserInfo
     case fetchAppointmentInfo
     case fetchProviderInfo
     var urlstring : URL {
         switch self {
-        case .fetchMassageInfo : return  URL(string: "https://jsonplaceholder.typicode.com/users")!
+        case .fetchUserInfo : return  URL(string: "https://soothe-cme-internship-default-rtdb.firebaseio.com/.json")!
         case .fetchAppointmentInfo : return URL(string: "https://jsonplaceholder.typicode.com/users")!
         case .fetchProviderInfo : return URL(string: "https://jsonplaceholder.typicode.com/users")!
         }
     }
 }
-/*extension NetworkError: LocalizedError {
-    var errorDescription: String? {
-        switch self {
-        case .invalidURL:
-            return NSLocalizedString("API_CALLER_ERROR_InvalidURL", comment: "Invalid URL")
-        case .responseError:
-            return NSLocalizedString("API_CALLER_ERROR_Unexpectedstatuscode", comment: "Invalid response")
-        case .unknown:
-            return NSLocalizedString("API_CALLER_ERROR_Unknownerror", comment: "Unknown error")
+    
+    enum PostEndpoint{
+        case postUserInfo
+        case postAppointmentInfo
+        case postProviderInfo
+        var urlstring : URL {
+            switch self {
+            case .postUserInfo : return  URL(string: "https://soothe-cme-internship-default-rtdb.firebaseio.com/:user.json")!
+            case .postAppointmentInfo : return URL(string: "https://jsonplaceholder.typicode.com/users")!
+            case .postProviderInfo : return URL(string: "https://jsonplaceholder.typicode.com/users")!
+            }
         }
     }
-}*/
 }
+    
+

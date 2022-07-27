@@ -12,11 +12,12 @@ class ProfileViewModel{
     var observer:AnyCancellable?
     init(model : Profile){
         self.model = model
-        observer = APIcaller.shared.getData(endpoint: .fetchMassageInfo,type: Profile.self)
+        observer = APIcaller.shared.getData(endpoint: .fetchUserInfo,type: Profile.self)
             .sink { error in
                 print(error)
             } receiveValue: { [weak self] value in
-                self?.model = value[0]
+                print(value)
+                self?.model = value
             }
     }
     var name:String {

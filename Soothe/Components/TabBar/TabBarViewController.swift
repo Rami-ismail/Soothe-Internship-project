@@ -19,8 +19,6 @@ class TabBarViewController: UITabBarController {
     
     override func viewDidLoad() {
         super.viewDidLoad()
-        viewModel.viewModelToViewController()
-        self.setViewControllers(viewModel.viewcontrollers, animated: true)
         setupViews()
     }
     private lazy var button: UIButton = {
@@ -35,31 +33,43 @@ class TabBarViewController: UITabBarController {
     }()
     private func setupViews(){
         setupTabBar()
-        tabBar.addSubview(button)
-        var buttonconstraints = [NSLayoutConstraint]()
-        buttonconstraints.append(contentsOf: [
-            button.widthAnchor.constraint(equalToConstant: 64),
-            button.heightAnchor.constraint(equalToConstant: 64),
-            button.centerXAnchor.constraint(equalTo: tabBar.centerXAnchor),
-            button.centerYAnchor.constraint(equalTo: tabBar.centerYAnchor,constant: -20)
-        ])
-        NSLayoutConstraint.activate(buttonconstraints)
     }
     
     func setupTabBar(){
-        guard let items = self.tabBar.items else {return }
-        var counter = 0
-        for vc in viewModel.viewcontrollers {
-            switch vc {
-            case let vc as HomeViewController:
-                items[counter].image = UIImage(systemName: vc.viewModel.imageName)
-                counter+=1
-            case let vc as ProfileViewController:
-                items[counter].image = UIImage(systemName: vc.viewModel.imageName)
-                counter+=1
-            default : break
-                
+        let viewmodels = viewModel.viewModels
+        var viewcontrollers : [UIViewController] = []
+        for index in 0..<viewmodels.count {
+            let vm = viewmodels[index]
+            switch vm{
+            case .Home(let homeviewmodel):
+                viewcontrollers.append(HomeViewController(viewModel: homeviewmodel))
+            case .Profile(let profileviewmodel):
+                viewcontrollers.append(ProfileViewController(viewModel: profileviewmodel))
+            case .CTA(_):
+                viewcontrollers.append(UIViewController())
+                tabBar.addSubview(button)
+                var buttonconstraints = [NSLayoutConstraint]()
+                buttonconstraints.append(contentsOf: [
+                    button.widthAnchor.constraint(equalToConstant: 64),
+                    button.heightAnchor.constraint(equalToConstant: 64),
+                    button.centerXAnchor.constraint(equalTo: tabBar.centerXAnchor),
+                    button.centerYAnchor.constraint(equalTo: tabBar.centerYAnchor,constant: -20)
+                ])
+                NSLayoutConstraint.activate(buttonconstraints)
             }
         }
-    }
+        self.setViewControllers(viewcontrollers, animated: false)
+        for index in 0..<viewmodels.count {
+            let vm = viewmodels[index]
+            guard let items = tabBar.items else {return}
+            switch vm{
+            case .Home(_):
+               items[index].image = UIImage(systemName: "house")
+            case .Profile(_):
+               items[index].image = UIImage(systemName: "person")
+            case .CTA(_):
+                items[index].isEnabled = false
+        }
+}
+}
 }

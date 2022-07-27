@@ -6,7 +6,7 @@
 //
 
 import UIKit
-
+import Alamofire
 class ProfileViewController: UIViewController {
     @Published var viewModel: ProfileViewModel
     init(viewModel:ProfileViewModel) {
@@ -55,6 +55,15 @@ class ProfileViewController: UIViewController {
         img.clipsToBounds = true
         return img
     }()
+    private lazy var button : UIButton = {
+        var btn = UIButton()
+        btn.setTitle("postdata", for: .normal)
+        btn.addTarget(self, action: #selector(adddata), for: .touchUpInside)
+        return btn
+    }()
+    @objc func adddata(){
+        //AF.request(<#T##convertible: URLConvertible##URLConvertible#>, method: <#T##HTTPMethod#>, parameters: <#T##Encodable?#>, encoder: <#T##ParameterEncoder#>, headers: <#T##HTTPHeaders?#>, //interceptor: <#T##RequestInterceptor?#>, requestModifier: <#T##Session.RequestModifier?##Session.RequestModifier?##(inout URLRequest) throws -> Void#>)
+    }
     func setupView() {
         super.viewDidLayoutSubviews()
         view.addSubview(stackView)

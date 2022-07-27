@@ -26,4 +26,5 @@ enum TableCellViewModel {
 enum TabBarViewModels {
     case Home (HomeViewModel)
     case Profile(ProfileViewModel)
+    case CTA(CTAViewModel)
 }

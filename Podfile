@@ -2,5 +2,7 @@
 # platform :ios, '9.0'
 
 target 'Soothe' do
-pod 'Alamofire'
+  pod 'Alamofire';
+  pod 'Firebase/Core';
+  pod 'Firebase/Database';
 end

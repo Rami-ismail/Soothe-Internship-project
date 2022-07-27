@@ -11,7 +11,6 @@ struct Profile:Codable {
         var username:String=""
         var email:String=""
         var address:Adress?
-        //var profileimagename: String = "JohnImage"
 }
 struct Adress : Codable{
     var street:String

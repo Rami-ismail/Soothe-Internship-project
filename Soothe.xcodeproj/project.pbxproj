@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1DD019B9FEC85CBFE53DCFE9 /* libPods-Soothe.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2635AC79C9D50821242011EF /* libPods-Soothe.a */; };
 		1F1519C1287DA33600321243 /* PlaceholderViewTableCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F1519C0287DA33600321243 /* PlaceholderViewTableCell.swift */; };
 		1F3000B9286C7FB500404B75 /* AppointmentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F3000B8286C7FB500404B75 /* AppointmentViewModel.swift */; };
 		1F3000BB286C7FCA00404B75 /* AppointmentModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F3000BA286C7FCA00404B75 /* AppointmentModel.swift */; };
@@ -22,6 +23,7 @@
 		1F8BD6F5286B475400FC9F77 /* PlaceHolderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8BD6F4286B475400FC9F77 /* PlaceHolderView.swift */; };
 		1F8BD6F7286B477B00FC9F77 /* PlaceHolderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8BD6F6286B477B00FC9F77 /* PlaceHolderViewModel.swift */; };
 		1F8BD6F9286B479300FC9F77 /* PlaceHolderModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8BD6F8286B479300FC9F77 /* PlaceHolderModel.swift */; };
+		1F8FB2DE288FE98000E632AE /* CTAViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8FB2DD288FE98000E632AE /* CTAViewModel.swift */; };
 		1F9CE68D28755E1C00972CA0 /* PastAppointmentTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CE68C28755E1C00972CA0 /* PastAppointmentTableViewCell.swift */; };
 		1F9CE68F28755E5B00972CA0 /* PastAppointmentTableCellViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CE68E28755E5B00972CA0 /* PastAppointmentTableCellViewModel.swift */; };
 		1F9CE6912875687700972CA0 /* CollectionTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CE6902875687700972CA0 /* CollectionTableViewCell.swift */; };
@@ -39,13 +41,12 @@
 		1FB90A782889884F00A175A1 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A772889884F00A175A1 /* ProfileViewController.swift */; };
 		1FB90A7A2889886400A175A1 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A792889886400A175A1 /* ProfileViewModel.swift */; };
 		1FB90A7C2889887200A175A1 /* ProfileModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A7B2889887200A175A1 /* ProfileModel.swift */; };
+		1FD027BE288EC2E800DA0F36 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1FD027BD288EC2E800DA0F36 /* GoogleService-Info.plist */; };
 		1FD62D552887D8A600176486 /* TabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD62D542887D8A600176486 /* TabBarViewController.swift */; };
 		1FD62D592887D96200176486 /* TabBarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD62D582887D96200176486 /* TabBarViewModel.swift */; };
-		C51C2E6C4984924804380EF6 /* libPods-Soothe.a in Frameworks */ = {isa = PBXBuildFile; fileRef = A89D018622550FBD17207E0E /* libPods-Soothe.a */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		190A3A034BD350B8D182677A /* Pods-Soothe.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Soothe.debug.xcconfig"; path = "Target Support Files/Pods-Soothe/Pods-Soothe.debug.xcconfig"; sourceTree = "<group>"; };
 		1F1519C0287DA33600321243 /* PlaceholderViewTableCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceholderViewTableCell.swift; sourceTree = "<group>"; };
 		1F3000B8286C7FB500404B75 /* AppointmentViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentViewModel.swift; sourceTree = "<group>"; };
 		1F3000BA286C7FCA00404B75 /* AppointmentModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentModel.swift; sourceTree = "<group>"; };
@@ -63,6 +64,7 @@
 		1F8BD6F4286B475400FC9F77 /* PlaceHolderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceHolderView.swift; sourceTree = "<group>"; };
 		1F8BD6F6286B477B00FC9F77 /* PlaceHolderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceHolderViewModel.swift; sourceTree = "<group>"; };
 		1F8BD6F8286B479300FC9F77 /* PlaceHolderModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceHolderModel.swift; sourceTree = "<group>"; };
+		1F8FB2DD288FE98000E632AE /* CTAViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CTAViewModel.swift; sourceTree = "<group>"; };
 		1F9CE68C28755E1C00972CA0 /* PastAppointmentTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PastAppointmentTableViewCell.swift; sourceTree = "<group>"; };
 		1F9CE68E28755E5B00972CA0 /* PastAppointmentTableCellViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PastAppointmentTableCellViewModel.swift; sourceTree = "<group>"; };
 		1F9CE6902875687700972CA0 /* CollectionTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionTableViewCell.swift; sourceTree = "<group>"; };
@@ -82,10 +84,12 @@
 		1FB90A772889884F00A175A1 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
 		1FB90A792889886400A175A1 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
 		1FB90A7B2889887200A175A1 /* ProfileModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileModel.swift; sourceTree = "<group>"; };
+		1FD027BD288EC2E800DA0F36 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		1FD62D542887D8A600176486 /* TabBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarViewController.swift; sourceTree = "<group>"; };
 		1FD62D582887D96200176486 /* TabBarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarViewModel.swift; sourceTree = "<group>"; };
-		8DAC0AF1A485AF757F74BF43 /* Pods-Soothe.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Soothe.release.xcconfig"; path = "Target Support Files/Pods-Soothe/Pods-Soothe.release.xcconfig"; sourceTree = "<group>"; };
-		A89D018622550FBD17207E0E /* libPods-Soothe.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Soothe.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		2635AC79C9D50821242011EF /* libPods-Soothe.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Soothe.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5ED2489A251358A002846BCA /* Pods-Soothe.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Soothe.debug.xcconfig"; path = "Target Support Files/Pods-Soothe/Pods-Soothe.debug.xcconfig"; sourceTree = "<group>"; };
+		8432AEC7E038D8031AAF2042 /* Pods-Soothe.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Soothe.release.xcconfig"; path = "Target Support Files/Pods-Soothe/Pods-Soothe.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -93,30 +97,13 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C51C2E6C4984924804380EF6 /* libPods-Soothe.a in Frameworks */,
+				1DD019B9FEC85CBFE53DCFE9 /* libPods-Soothe.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		070826CBDB9A27426678D819 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				190A3A034BD350B8D182677A /* Pods-Soothe.debug.xcconfig */,
-				8DAC0AF1A485AF757F74BF43 /* Pods-Soothe.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
-		08A409439E9BA2BBF84841A7 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				A89D018622550FBD17207E0E /* libPods-Soothe.a */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 		1F3000BC286C805F00404B75 /* Provider */ = {
 			isa = PBXGroup;
 			children = (
@@ -130,10 +117,11 @@
 		1F8BD6CC286B2E3600FC9F77 = {
 			isa = PBXGroup;
 			children = (
+				1F8FB2DD288FE98000E632AE /* CTAViewModel.swift */,
 				1F8BD6D7286B2E3600FC9F77 /* Soothe */,
 				1F8BD6D6286B2E3600FC9F77 /* Products */,
-				070826CBDB9A27426678D819 /* Pods */,
-				08A409439E9BA2BBF84841A7 /* Frameworks */,
+				FDF324E49A77BBEF73B41A6E /* Pods */,
+				5D631FAA395098CA80EC8737 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -158,6 +146,7 @@
 				1F8BD6E6286B2E3900FC9F77 /* LaunchScreen.storyboard */,
 				1F8BD6E9286B2E3900FC9F77 /* Info.plist */,
 				1F8BD6E1286B2E3600FC9F77 /* Soothe.xcdatamodeld */,
+				1FD027BD288EC2E800DA0F36 /* GoogleService-Info.plist */,
 			);
 			path = Soothe;
 			sourceTree = "<group>";
@@ -305,6 +294,23 @@
 			path = TabBar;
 			sourceTree = "<group>";
 		};
+		5D631FAA395098CA80EC8737 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2635AC79C9D50821242011EF /* libPods-Soothe.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FDF324E49A77BBEF73B41A6E /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				5ED2489A251358A002846BCA /* Pods-Soothe.debug.xcconfig */,
+				8432AEC7E038D8031AAF2042 /* Pods-Soothe.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -366,6 +372,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				1F8BD6E8286B2E3900FC9F77 /* LaunchScreen.storyboard in Resources */,
+				1FD027BE288EC2E800DA0F36 /* GoogleService-Info.plist in Resources */,
 				1FB90A712889540600A175A1 /* Localizable.strings in Resources */,
 				1F8BD6E5286B2E3900FC9F77 /* Assets.xcassets in Resources */,
 			);
@@ -420,6 +427,7 @@
 				1FB90A7C2889887200A175A1 /* ProfileModel.swift in Sources */,
 				1FD62D592887D96200176486 /* TabBarViewModel.swift in Sources */,
 				1F3000B9286C7FB500404B75 /* AppointmentViewModel.swift in Sources */,
+				1F8FB2DE288FE98000E632AE /* CTAViewModel.swift in Sources */,
 				1F3000C2286C812600404B75 /* ProviderViewModel.swift in Sources */,
 				1F9CE6912875687700972CA0 /* CollectionTableViewCell.swift in Sources */,
 				1F3000C0286C80D100404B75 /* ProviderView.swift in Sources */,
@@ -582,7 +590,7 @@
 		};
 		1F8BD6ED286B2E3900FC9F77 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 190A3A034BD350B8D182677A /* Pods-Soothe.debug.xcconfig */;
+			baseConfigurationReference = 5ED2489A251358A002846BCA /* Pods-Soothe.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -610,7 +618,7 @@
 		};
 		1F8BD6EE286B2E3900FC9F77 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8DAC0AF1A485AF757F74BF43 /* Pods-Soothe.release.xcconfig */;
+			baseConfigurationReference = 8432AEC7E038D8031AAF2042 /* Pods-Soothe.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
