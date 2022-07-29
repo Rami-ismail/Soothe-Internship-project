@@ -12,13 +12,10 @@ class ProfileViewModel{
     var observer:AnyCancellable?
     init(model : Profile){
         self.model = model
-        observer = APIcaller.shared.getData(endpoint: .fetchUserInfo,type: Profile.self)
-            .sink { error in
-                print(error)
-            } receiveValue: { [weak self] value in
-                print(value)
-                self?.model = value
-            }
+        Task{
+            let models:[Profile] = try await APIcaller.shared.getData(endpoint: .fetchUserInfo,type: [Profile].self)
+            if (models.count != 0) {self.model = models[0]}
+        }
     }
     var name:String {
         model.name
@@ -32,4 +29,13 @@ class ProfileViewModel{
     var profileimagename: String = "JohnImage"
     
     var imageName = "person"
+    func sendObject(){
+        Task{
+            let address = Adress(street: "beirut", suite: "suite", city: "beirut", zipcode: "0000")
+            let model = Profile(id: Int.random(in: 1..<1000), name: "rami", username: "yuto", email: "ramiismail2018@gmail.com", address: address)
+            let response : Profile = try await APIcaller.shared.sendData(endpoint: .postUserInfo, body: model)
+            print(response)
+        }
+    }
 }
+

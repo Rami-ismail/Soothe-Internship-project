@@ -57,19 +57,25 @@ class ProfileViewController: UIViewController {
     }()
     private lazy var button : UIButton = {
         var btn = UIButton()
-        btn.setTitle("postdata", for: .normal)
-        btn.addTarget(self, action: #selector(adddata), for: .touchUpInside)
+        btn.layer.cornerRadius = 20
+        btn.translatesAutoresizingMaskIntoConstraints = false
+        btn.backgroundColor = .systemRed
+        btn.clipsToBounds = true
+        btn.setTitle("Send", for: .normal)
+        btn.titleLabel?.textAlignment = .center
+        btn.titleLabel?.font = UIFont.systemFont(ofSize: 15)
+        btn.addTarget(self, action: #selector(sendprofile), for: .touchUpInside)
         return btn
     }()
-    @objc func adddata(){
-        //AF.request(<#T##convertible: URLConvertible##URLConvertible#>, method: <#T##HTTPMethod#>, parameters: <#T##Encodable?#>, encoder: <#T##ParameterEncoder#>, headers: <#T##HTTPHeaders?#>, //interceptor: <#T##RequestInterceptor?#>, requestModifier: <#T##Session.RequestModifier?##Session.RequestModifier?##(inout URLRequest) throws -> Void#>)
+    @objc func sendprofile(){
+        viewModel.sendObject()
     }
-    func setupView() {
-        super.viewDidLayoutSubviews()
+    func setupView(){
         view.addSubview(stackView)
         stackView.addArrangedSubview(image)
         stackView.addArrangedSubview(nameLabel)
         stackView.addArrangedSubview(numberLabel)
+        stackView.addArrangedSubview(button)
         var stackViewconstraints = [NSLayoutConstraint]()
         stackViewconstraints.append(contentsOf: [
             stackView.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor),
@@ -83,10 +89,17 @@ class ProfileViewController: UIViewController {
             image.heightAnchor.constraint(equalToConstant: 200)
         ])
         NSLayoutConstraint.activate(imageconstraints)
+        var buttonconstraints = [NSLayoutConstraint]()
+        buttonconstraints.append(contentsOf: [
+            button.widthAnchor.constraint(equalToConstant: 100),
+           
+        ])
+        NSLayoutConstraint.activate(buttonconstraints)
     }
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = .white
         setupView()
-    }    
+        
+}
 }

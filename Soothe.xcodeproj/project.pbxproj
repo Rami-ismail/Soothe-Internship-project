@@ -117,7 +117,6 @@
 		1F8BD6CC286B2E3600FC9F77 = {
 			isa = PBXGroup;
 			children = (
-				1F8FB2DD288FE98000E632AE /* CTAViewModel.swift */,
 				1F8BD6D7286B2E3600FC9F77 /* Soothe */,
 				1F8BD6D6286B2E3600FC9F77 /* Products */,
 				FDF324E49A77BBEF73B41A6E /* Pods */,
@@ -288,6 +287,7 @@
 		1FD62D532887D58E00176486 /* TabBar */ = {
 			isa = PBXGroup;
 			children = (
+				1F8FB2DD288FE98000E632AE /* CTAViewModel.swift */,
 				1FD62D542887D8A600176486 /* TabBarViewController.swift */,
 				1FD62D582887D96200176486 /* TabBarViewModel.swift */,
 			);

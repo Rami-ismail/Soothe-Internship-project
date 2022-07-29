@@ -6,7 +6,8 @@
 //
 
 import Foundation
-struct Profile:Codable {
+struct Profile:Codable,Identifiable {
+        var id : Int?
         var name : String=""
         var username:String=""
         var email:String=""

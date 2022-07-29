@@ -15,20 +15,23 @@ class APIcaller {
     
     var cancellables = Set<AnyCancellable>()
     
-    func getData<T: Decodable>(endpoint: FetchEndpoint, type: T.Type = T.self) -> Future<T, AFError> {
-        return Future<T, AFError> {  promise in
-            AF.request(endpoint.urlstring,method: .get)
-                .publishDecodable(type:T.self,decoder: JSONDecoder())
-                .value()
-                .receive(on: DispatchQueue.main)
-                .sink(receiveCompletion: { (completion) in
-                    print("request completed")
-                }, receiveValue: {
-                    promise(.success($0))
-                })
-                .store(in: &self.cancellables)
+    func getData<T: Decodable>(endpoint: FetchEndpoint, type: [T].Type = [T].self) async throws -> [T]{
+        let (data,_) = try await URLSession.shared.data(from: endpoint.urlstring)
+        let decoder = JSONDecoder()
+        decoder.keyDecodingStrategy = .convertFromSnakeCase
+        let users = try decoder.decode(type, from: data)
+        return users
     }
-}
+    func sendData<T:Decodable,E:Encodable>(endpoint: PostEndpoint, body:E ) async throws -> T {
+        do {
+            let request = try URLRequest(url: endpoint.urlstring, method: .post)
+            let encoder = JSONEncoder()
+            encoder.keyEncodingStrategy = .convertToSnakeCase
+            let data = try encoder.encode(body)
+            let response = try await URLSession.shared.upload(for:request,from:data)
+            return try JSONDecoder().decode(T.self, from: response.0)
+        }
+    }
  
 enum FetchEndpoint{
     case fetchUserInfo
@@ -37,7 +40,7 @@ enum FetchEndpoint{
     var urlstring : URL {
         switch self {
         case .fetchUserInfo : return  URL(string: "https://soothe-cme-internship-default-rtdb.firebaseio.com/.json")!
-        case .fetchAppointmentInfo : return URL(string: "https://jsonplaceholder.typicode.com/users")!
+        case .fetchAppointmentInfo : return URL(string: "mongodb+srv://rami_ismail:Ramichko1234@cluster0.gaicjuo.mongodb.net/test")!
         case .fetchProviderInfo : return URL(string: "https://jsonplaceholder.typicode.com/users")!
         }
     }
@@ -49,7 +52,7 @@ enum FetchEndpoint{
         case postProviderInfo
         var urlstring : URL {
             switch self {
-            case .postUserInfo : return  URL(string: "https://soothe-cme-internship-default-rtdb.firebaseio.com/:user.json")!
+            case .postUserInfo : return  URL(string: "https://soothe-cme-internship-default-rtdb.firebaseio.com/.json")!
             case .postAppointmentInfo : return URL(string: "https://jsonplaceholder.typicode.com/users")!
             case .postProviderInfo : return URL(string: "https://jsonplaceholder.typicode.com/users")!
             }
