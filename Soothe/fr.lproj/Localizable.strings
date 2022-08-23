@@ -1,6 +1,3 @@
-"API_CALLER_ERROR_InvalidURL" = "URL Invalide";
-"API_CALLER_ERROR_Unexpectedstatuscode" = "Code d'état innatendu";
-"API_CALLER_ERROR_Unknownerror" = "Erreur Inconnue";
 "PlaceholderView_BUTTONTEXT" = "Réserver";
 "Placeholder_headline" = "Rien n'est réserver...jusqu'au moment";
 "Placeholder_underline" = "Des soins de bien-être et de beauté à portée de main";
@@ -16,3 +13,4 @@
 "With_Keyword" = " avec ";
 "And_Keyword" = " et ";
 "TabBar_HomeTab_Name" = "Principale";
+"TabBar_ProfileTab_Name" = "Profil";

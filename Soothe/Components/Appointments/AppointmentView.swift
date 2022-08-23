@@ -20,8 +20,8 @@ class AppointmentView: UIView {
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
     }
-
-     private lazy var imageView : UIImageView = {
+    
+    private lazy var imageView : UIImageView = {
         var imgView = UIImageView()
         imgView.translatesAutoresizingMaskIntoConstraints = false
         return imgView
@@ -89,7 +89,6 @@ class AppointmentView: UIView {
         stkView.axis = .horizontal
         return stkView
     }()
-
     private lazy var providerView :ProviderView = {
         var providerView = ProviderView()
         providerView.alignment = .leading
@@ -116,7 +115,6 @@ class AppointmentView: UIView {
         detailStackView.addArrangedSubview(titleLabel)
         detailStackView.addArrangedSubview(dateLabel)
         imageView.addSubview(appointementStateLabel)
-    
         var appointementStateLabelconstraints = [NSLayoutConstraint]()
         appointementStateLabelconstraints.append(contentsOf: [
             appointementStateLabel.heightAnchor.constraint(equalTo : imageView.heightAnchor , multiplier: 0.1),
@@ -124,8 +122,6 @@ class AppointmentView: UIView {
             appointementStateLabel.topAnchor.constraint(equalTo : imageView.topAnchor,constant: 10),
         ])
         NSLayoutConstraint.activate(appointementStateLabelconstraints)
-    
-        
         var providerViewconstraints = [NSLayoutConstraint]()
         providerViewconstraints.append(contentsOf: [
             providerView.heightAnchor.constraint(equalTo: detailStackView.heightAnchor,multiplier: 0.3),
@@ -136,8 +132,6 @@ class AppointmentView: UIView {
             summaryStackView.widthAnchor.constraint(equalTo: mainStackView.widthAnchor),
         ])
         NSLayoutConstraint.activate(summaryStackViewconstraints)
-
-        
         var mainStackViewconstraints = [NSLayoutConstraint]()
         mainStackViewconstraints.append(contentsOf: [
             mainStackView.widthAnchor.constraint(equalTo: self.widthAnchor),
@@ -153,7 +147,6 @@ class AppointmentView: UIView {
         NSLayoutConstraint.activate(imgViewconstraints)
         
     }
-
     private func configureAppointementState(){
         switch viewModel.state {
         case .unbooked : appointementStateLabel.text = NSLocalizedString("AppointmentView_UNBOOKED_STATE", comment: "")
@@ -165,7 +158,6 @@ class AppointmentView: UIView {
         case .requested : appointementStateLabel.text = NSLocalizedString("AppointmentView_REQUESTED_STATE", comment: "")
         }
     }
-    
     private func configureView(){
         configureAppointementState()
         providerStateLabel.text = viewModel.rating

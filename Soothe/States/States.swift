@@ -18,11 +18,13 @@ enum ProviderState {
     case appointed
 }
 enum TableCellViewModel {
-    case collectionViewModel(viewmodels:[AppointmentViewModel])
-    case pastAppointementTableCellViewModel(viewmodels:[AppointmentTableCellViewModel])
+    case collectionViewModel(viewmodel:[AppointmentViewModel])
+    case pastAppointementTableCellViewModel(viewmodels:[PastAppointmentTableCellViewModel])
     case upcomingAppointmentTableCellViewModel(viewModels:[AppointmentViewModel])
     case placeholder(viewmodel: PlaceholderViewModel)
 }
-enum CollectionCellViewModel{
-    case AppointmentViewModel(viewmodels:[AppointmentViewModel])
+enum TabBarViewModels {
+    case Home (HomeViewModel)
+    case Profile(ProfileViewModel)
+    case CTA(CTAViewModel)
 }

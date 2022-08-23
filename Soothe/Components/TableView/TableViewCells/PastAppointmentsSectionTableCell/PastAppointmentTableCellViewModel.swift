@@ -6,7 +6,7 @@
 //
 
 import Foundation
-class AppointmentTableCellViewModel{
+class PastAppointmentTableCellViewModel{
     var model : Appointment
     init(model : Appointment){
         self.model = model
@@ -17,8 +17,8 @@ class AppointmentTableCellViewModel{
     var providers : [ProviderViewModel]{
         var providers = [ProviderViewModel]()
         model.providers.forEach({(provider) in
-        let viewmodel = ProviderViewModel(model: provider)
-        providers.append(viewmodel)
+            let viewmodel = ProviderViewModel(model: provider)
+            providers.append(viewmodel)
         })
         return providers
     }
@@ -33,7 +33,7 @@ class AppointmentTableCellViewModel{
                     else {title.append(providerViewModel.firstName)}
                     counter+=1
                 }
-               
+                
             }
         }
         return title

@@ -8,7 +8,7 @@
 import Foundation
 import UIKit
 class ProviderViewModel{
-
+    
     var model : Provider
     init(model : Provider){
         self.model = model
@@ -34,5 +34,4 @@ class ProviderViewModel{
     var rating : Double {
         model.rating
     }
-    
 }

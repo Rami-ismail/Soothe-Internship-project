@@ -20,7 +20,7 @@ class AppointmentViewModel{
     var providers : [ProviderViewModel]{
         var providers = [ProviderViewModel]()
         model.providers.forEach({(provider) in
-        let viewmodel = ProviderViewModel(model: provider)
+            let viewmodel = ProviderViewModel(model: provider)
             providers.append(viewmodel)
         })
         return providers
@@ -35,7 +35,7 @@ class AppointmentViewModel{
             if (counter != 1) { text.append(" / ")}
             !provider.ispending ? text.append( "★\(provider.rating)") : ()
             counter += 1
-            }
+        }
         return text
     }
     var title : String {
@@ -46,7 +46,6 @@ class AppointmentViewModel{
                 counter+=1
                 provider.ispending ? title.append("\(provider.gender) Provider") : title.append(provider.firstName)
                 if (counter == providers.count) {title.append(NSLocalizedString("And_Keyword", comment: ""))} else {title.append(" ")}
-                
             }
         }
         return title

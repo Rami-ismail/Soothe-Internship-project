@@ -13,7 +13,6 @@ class CollectionTableViewCell: UITableViewCell {
             configureView()
         }
     }
-
     override init(style: UITableViewCell.CellStyle, reuseIdentifier: String?) {
         super.init(style: style, reuseIdentifier: reuseIdentifier)
         setupView()
@@ -22,13 +21,13 @@ class CollectionTableViewCell: UITableViewCell {
         fatalError("init(coder:) has not been implemented")
     }
     static var reuseIdentifier : String = "CollectionTableViewCell"
-
+    
     private lazy var collection :CollectionView = {
         var collection = CollectionView(frame: .zero, collectionViewLayout: collectionlayout)
         collection.translatesAutoresizingMaskIntoConstraints = false
         return collection
     }()
-     private lazy var collectionlayout  : UICollectionViewFlowLayout = {
+    private lazy var collectionlayout  : UICollectionViewFlowLayout = {
         var layout = UICollectionViewFlowLayout()
         layout.scrollDirection = .horizontal
         layout.itemSize = CGSize(width: 250, height: 310)
@@ -36,7 +35,6 @@ class CollectionTableViewCell: UITableViewCell {
         layout.minimumLineSpacing = 20
         return layout
     }()
-
     private func configureView(){
         collection.viewModel = viewModel
     }
@@ -49,8 +47,6 @@ class CollectionTableViewCell: UITableViewCell {
             collection.bottomAnchor.constraint(equalTo: contentView.bottomAnchor),
             collection.trailingAnchor.constraint(equalTo: contentView.trailingAnchor),
         ])
-       NSLayoutConstraint.activate(collectionconstraints)
-        
-        
+        NSLayoutConstraint.activate(collectionconstraints)
     }
 }

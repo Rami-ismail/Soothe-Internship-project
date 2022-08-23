@@ -7,9 +7,9 @@
 
 import UIKit
 import Combine
-class ViewController: UIViewController {
-    @Published var viewModel: ViewModel
-    init(viewModel:ViewModel) {
+class HomeViewController: UIViewController {
+    private var viewModel: HomeViewModel
+    init(viewModel:HomeViewModel) {
         self.viewModel = viewModel
         super.init(nibName: nil, bundle: nil)
         self.title = NSLocalizedString("TabBar_HomeTab_Name", comment: "")
@@ -36,11 +36,11 @@ class ViewController: UIViewController {
         lbl.text = NSLocalizedString("ViewController_CompletedSectionHeaderLabel", comment: "")
         return lbl
     }()
-
+    
     private lazy var tableview : UITableView = {
         let table = UITableView(frame:.zero ,style: .grouped )
         table.register(CollectionTableViewCell.self, forCellReuseIdentifier: CollectionTableViewCell.reuseIdentifier)
-        table.register(AppointmentTableViewCell.self, forCellReuseIdentifier: AppointmentTableViewCell.reuseIdentifier)
+        table.register(PastAppointmentTableViewCell.self, forCellReuseIdentifier: PastAppointmentTableViewCell.reuseIdentifier)
         table.register(UpcomingAppointmentTableViewCell.self,forCellReuseIdentifier: UpcomingAppointmentTableViewCell.reuseIdentifier)
         table.register(PlaceholderViewTableCell.self,forCellReuseIdentifier: PlaceholderViewTableCell.reuseIdentifier)
         table.dataSource = self
@@ -51,7 +51,7 @@ class ViewController: UIViewController {
         table.backgroundColor = .white
         table.translatesAutoresizingMaskIntoConstraints = false
         table.sectionFooterHeight = 5
-       return table
+        return table
     }()
     private lazy var placeholderview : PlaceHolderView = {
         var placeholder = PlaceHolderView()
@@ -59,7 +59,7 @@ class ViewController: UIViewController {
         placeholder.viewModel.$ishidden.sink { [weak self] value in
             self?.tableview.isHidden = !value
         }.store(in: &observer)
-       placeholder.translatesAutoresizingMaskIntoConstraints = false
+        placeholder.translatesAutoresizingMaskIntoConstraints = false
         return placeholder
     }()
     
@@ -73,13 +73,13 @@ class ViewController: UIViewController {
     }
     private func setupViews() {
         var tableconstraints = [NSLayoutConstraint]()
-         tableconstraints.append(contentsOf: [
-         tableview.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
-          tableview.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor,constant: 10),
-           tableview.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor),
+        tableconstraints.append(contentsOf: [
+            tableview.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
+            tableview.leadingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.leadingAnchor,constant: 10),
+            tableview.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor),
             tableview.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor,constant:-10),
         ])
-       NSLayoutConstraint.activate(tableconstraints)
+        NSLayoutConstraint.activate(tableconstraints)
         var placeholderconstraints = [NSLayoutConstraint]()
         placeholderconstraints.append(contentsOf: [
             placeholderview.topAnchor.constraint(equalTo: view.safeAreaLayoutGuide.topAnchor),
@@ -87,11 +87,11 @@ class ViewController: UIViewController {
             placeholderview.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor),
             placeholderview.trailingAnchor.constraint(equalTo: view.safeAreaLayoutGuide.trailingAnchor),
         ])
-     NSLayoutConstraint.activate(placeholderconstraints)
+        NSLayoutConstraint.activate(placeholderconstraints)
     }
 }
 
-extension ViewController :UITableViewDataSource, UITableViewDelegate {
+extension HomeViewController :UITableViewDataSource, UITableViewDelegate {
     func numberOfSections(in tableView: UITableView) -> Int {        
         return viewModel.viewModels.count
     }
@@ -104,12 +104,12 @@ extension ViewController :UITableViewDataSource, UITableViewDelegate {
         case .placeholder(_) : return 1
         }
     }
-     
+    
     func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
         switch viewModel.viewModels[indexPath.section] {
         case .pastAppointementTableCellViewModel(let viewmodels) :
             let viewmodel = viewmodels[indexPath.row]
-            let cell = tableview.dequeueReusableCell(withIdentifier: AppointmentTableViewCell.reuseIdentifier, for: indexPath) as! AppointmentTableViewCell
+            let cell = tableview.dequeueReusableCell(withIdentifier: PastAppointmentTableViewCell.reuseIdentifier, for: indexPath) as! PastAppointmentTableViewCell
             cell.viewModel = viewmodel
             return cell
         case .collectionViewModel(let viewmodels) :
@@ -136,14 +136,14 @@ extension ViewController :UITableViewDataSource, UITableViewDelegate {
         case .placeholder(_): return 270
         }
     }
-
+    
     func tableView(_ tableView: UITableView, viewForHeaderInSection section: Int) -> UIView? {
         switch viewModel.viewModels[section] {
-       case .pastAppointementTableCellViewModel(let viewmodels) :
+        case .pastAppointementTableCellViewModel(let viewmodels) :
             return  viewmodels.isEmpty ?  nil : CompletedSectionHeaderLabel
-       case .collectionViewModel(let viewmodels) :
+        case .collectionViewModel(let viewmodels) :
             return viewmodels.isEmpty ?  nil : UpcomingSectionHeaderLabel
-       case .upcomingAppointmentTableCellViewModel(let viewmodels):
+        case .upcomingAppointmentTableCellViewModel(let viewmodels):
             return viewmodels.isEmpty ?  nil : UpcomingSectionHeaderLabel
         case .placeholder(_) :
             return UpcomingSectionHeaderLabel

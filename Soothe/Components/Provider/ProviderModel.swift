@@ -17,7 +17,6 @@ struct Provider {
     var rating : Double = 0
     var ispending : Bool = true
 }
-
 enum gender {
     case male
     case female

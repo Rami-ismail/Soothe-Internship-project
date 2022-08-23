@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1DD019B9FEC85CBFE53DCFE9 /* libPods-Soothe.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 2635AC79C9D50821242011EF /* libPods-Soothe.a */; };
 		1F1519C1287DA33600321243 /* PlaceholderViewTableCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F1519C0287DA33600321243 /* PlaceholderViewTableCell.swift */; };
 		1F3000B9286C7FB500404B75 /* AppointmentViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F3000B8286C7FB500404B75 /* AppointmentViewModel.swift */; };
 		1F3000BB286C7FCA00404B75 /* AppointmentModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F3000BA286C7FCA00404B75 /* AppointmentModel.swift */; };
@@ -15,17 +16,18 @@
 		1F3000C2286C812600404B75 /* ProviderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F3000C1286C812600404B75 /* ProviderViewModel.swift */; };
 		1F8BD6D9286B2E3600FC9F77 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8BD6D8286B2E3600FC9F77 /* AppDelegate.swift */; };
 		1F8BD6DB286B2E3600FC9F77 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8BD6DA286B2E3600FC9F77 /* SceneDelegate.swift */; };
-		1F8BD6DD286B2E3600FC9F77 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8BD6DC286B2E3600FC9F77 /* ViewController.swift */; };
+		1F8BD6DD286B2E3600FC9F77 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8BD6DC286B2E3600FC9F77 /* HomeViewController.swift */; };
 		1F8BD6E3286B2E3600FC9F77 /* Soothe.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 1F8BD6E1286B2E3600FC9F77 /* Soothe.xcdatamodeld */; };
 		1F8BD6E5286B2E3900FC9F77 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1F8BD6E4286B2E3900FC9F77 /* Assets.xcassets */; };
 		1F8BD6E8286B2E3900FC9F77 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 1F8BD6E6286B2E3900FC9F77 /* LaunchScreen.storyboard */; };
 		1F8BD6F5286B475400FC9F77 /* PlaceHolderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8BD6F4286B475400FC9F77 /* PlaceHolderView.swift */; };
 		1F8BD6F7286B477B00FC9F77 /* PlaceHolderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8BD6F6286B477B00FC9F77 /* PlaceHolderViewModel.swift */; };
 		1F8BD6F9286B479300FC9F77 /* PlaceHolderModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8BD6F8286B479300FC9F77 /* PlaceHolderModel.swift */; };
-		1F9CE68D28755E1C00972CA0 /* AppointmentTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CE68C28755E1C00972CA0 /* AppointmentTableViewCell.swift */; };
-		1F9CE68F28755E5B00972CA0 /* AppointmentTableCellViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CE68E28755E5B00972CA0 /* AppointmentTableCellViewModel.swift */; };
+		1F8FB2DE288FE98000E632AE /* CTAViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F8FB2DD288FE98000E632AE /* CTAViewModel.swift */; };
+		1F9CE68D28755E1C00972CA0 /* PastAppointmentTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CE68C28755E1C00972CA0 /* PastAppointmentTableViewCell.swift */; };
+		1F9CE68F28755E5B00972CA0 /* PastAppointmentTableCellViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CE68E28755E5B00972CA0 /* PastAppointmentTableCellViewModel.swift */; };
 		1F9CE6912875687700972CA0 /* CollectionTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CE6902875687700972CA0 /* CollectionTableViewCell.swift */; };
-		1F9CE6942876BB7200972CA0 /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CE6932876BB7100972CA0 /* ViewModel.swift */; };
+		1F9CE6942876BB7200972CA0 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CE6932876BB7100972CA0 /* HomeViewModel.swift */; };
 		1F9CE6992876D74C00972CA0 /* CollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F9CE6982876D74B00972CA0 /* CollectionView.swift */; };
 		1FAE0D3A287EFE41005079A2 /* UpcomingAppointmentTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FAE0D39287EFE41005079A2 /* UpcomingAppointmentTableViewCell.swift */; };
 		1FAE0D3E287EFFD1005079A2 /* UpcomingAppointmentsCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FAE0D3D287EFFD1005079A2 /* UpcomingAppointmentsCollectionViewCell.swift */; };
@@ -36,9 +38,12 @@
 		1FB8E77C286EBED00040D1BE /* AppointmentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB8E77B286EBED00040D1BE /* AppointmentView.swift */; };
 		1FB90A6E2889416C00A175A1 /* ApiCaller.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A6D2889416C00A175A1 /* ApiCaller.swift */; };
 		1FB90A712889540600A175A1 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1FB90A732889540600A175A1 /* Localizable.strings */; };
+		1FB90A782889884F00A175A1 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A772889884F00A175A1 /* ProfileViewController.swift */; };
+		1FB90A7A2889886400A175A1 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A792889886400A175A1 /* ProfileViewModel.swift */; };
+		1FB90A7C2889887200A175A1 /* ProfileModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FB90A7B2889887200A175A1 /* ProfileModel.swift */; };
+		1FD027BE288EC2E800DA0F36 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1FD027BD288EC2E800DA0F36 /* GoogleService-Info.plist */; };
 		1FD62D552887D8A600176486 /* TabBarViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD62D542887D8A600176486 /* TabBarViewController.swift */; };
 		1FD62D592887D96200176486 /* TabBarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD62D582887D96200176486 /* TabBarViewModel.swift */; };
-		1FD62D5B2888088C00176486 /* ViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD62D5A2888088C00176486 /* ViewModels.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -51,7 +56,7 @@
 		1F8BD6D5286B2E3600FC9F77 /* Soothe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Soothe.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1F8BD6D8286B2E3600FC9F77 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		1F8BD6DA286B2E3600FC9F77 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		1F8BD6DC286B2E3600FC9F77 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		1F8BD6DC286B2E3600FC9F77 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
 		1F8BD6E2286B2E3600FC9F77 /* Soothe.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Soothe.xcdatamodel; sourceTree = "<group>"; };
 		1F8BD6E4286B2E3900FC9F77 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		1F8BD6E7286B2E3900FC9F77 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -59,10 +64,11 @@
 		1F8BD6F4286B475400FC9F77 /* PlaceHolderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceHolderView.swift; sourceTree = "<group>"; };
 		1F8BD6F6286B477B00FC9F77 /* PlaceHolderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceHolderViewModel.swift; sourceTree = "<group>"; };
 		1F8BD6F8286B479300FC9F77 /* PlaceHolderModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceHolderModel.swift; sourceTree = "<group>"; };
-		1F9CE68C28755E1C00972CA0 /* AppointmentTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentTableViewCell.swift; sourceTree = "<group>"; };
-		1F9CE68E28755E5B00972CA0 /* AppointmentTableCellViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentTableCellViewModel.swift; sourceTree = "<group>"; };
+		1F8FB2DD288FE98000E632AE /* CTAViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CTAViewModel.swift; sourceTree = "<group>"; };
+		1F9CE68C28755E1C00972CA0 /* PastAppointmentTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PastAppointmentTableViewCell.swift; sourceTree = "<group>"; };
+		1F9CE68E28755E5B00972CA0 /* PastAppointmentTableCellViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PastAppointmentTableCellViewModel.swift; sourceTree = "<group>"; };
 		1F9CE6902875687700972CA0 /* CollectionTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionTableViewCell.swift; sourceTree = "<group>"; };
-		1F9CE6932876BB7100972CA0 /* ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
+		1F9CE6932876BB7100972CA0 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
 		1F9CE6982876D74B00972CA0 /* CollectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionView.swift; sourceTree = "<group>"; };
 		1FAE0D39287EFE41005079A2 /* UpcomingAppointmentTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpcomingAppointmentTableViewCell.swift; sourceTree = "<group>"; };
 		1FAE0D3D287EFFD1005079A2 /* UpcomingAppointmentsCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpcomingAppointmentsCollectionViewCell.swift; sourceTree = "<group>"; };
@@ -75,9 +81,15 @@
 		1FB90A722889540600A175A1 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		1FB90A742889542E00A175A1 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/LaunchScreen.strings; sourceTree = "<group>"; };
 		1FB90A752889542E00A175A1 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/Localizable.strings; sourceTree = "<group>"; };
+		1FB90A772889884F00A175A1 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		1FB90A792889886400A175A1 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		1FB90A7B2889887200A175A1 /* ProfileModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileModel.swift; sourceTree = "<group>"; };
+		1FD027BD288EC2E800DA0F36 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		1FD62D542887D8A600176486 /* TabBarViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarViewController.swift; sourceTree = "<group>"; };
 		1FD62D582887D96200176486 /* TabBarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarViewModel.swift; sourceTree = "<group>"; };
-		1FD62D5A2888088C00176486 /* ViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModels.swift; sourceTree = "<group>"; };
+		2635AC79C9D50821242011EF /* libPods-Soothe.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-Soothe.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5ED2489A251358A002846BCA /* Pods-Soothe.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Soothe.debug.xcconfig"; path = "Target Support Files/Pods-Soothe/Pods-Soothe.debug.xcconfig"; sourceTree = "<group>"; };
+		8432AEC7E038D8031AAF2042 /* Pods-Soothe.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Soothe.release.xcconfig"; path = "Target Support Files/Pods-Soothe/Pods-Soothe.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -85,6 +97,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1DD019B9FEC85CBFE53DCFE9 /* libPods-Soothe.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -106,6 +119,8 @@
 			children = (
 				1F8BD6D7286B2E3600FC9F77 /* Soothe */,
 				1F8BD6D6286B2E3600FC9F77 /* Products */,
+				FDF324E49A77BBEF73B41A6E /* Pods */,
+				5D631FAA395098CA80EC8737 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -121,15 +136,16 @@
 			isa = PBXGroup;
 			children = (
 				1FB90A732889540600A175A1 /* Localizable.strings */,
+				1FB90A6C2889413600A175A1 /* Api caller */,
+				1F9E14D9288AA5B6006D3840 /* States */,
 				1F8BD6EF286B40DD00FC9F77 /* Components */,
 				1F8BD6D8286B2E3600FC9F77 /* AppDelegate.swift */,
 				1F8BD6DA286B2E3600FC9F77 /* SceneDelegate.swift */,
-				1F8BD6DC286B2E3600FC9F77 /* ViewController.swift */,
-				1F9CE6932876BB7100972CA0 /* ViewModel.swift */,
 				1F8BD6E4286B2E3900FC9F77 /* Assets.xcassets */,
 				1F8BD6E6286B2E3900FC9F77 /* LaunchScreen.storyboard */,
 				1F8BD6E9286B2E3900FC9F77 /* Info.plist */,
 				1F8BD6E1286B2E3600FC9F77 /* Soothe.xcdatamodeld */,
+				1FD027BD288EC2E800DA0F36 /* GoogleService-Info.plist */,
 			);
 			path = Soothe;
 			sourceTree = "<group>";
@@ -137,13 +153,14 @@
 		1F8BD6EF286B40DD00FC9F77 /* Components */ = {
 			isa = PBXGroup;
 			children = (
-				1FB90A6C2889413600A175A1 /* Api caller */,
-				1FD62D532887D58E00176486 /* Tab Bar */,
-				1FB8E779286D9CCA0040D1BE /* States.swift */,
-				1F9CE68928755D0C00972CA0 /* TableView */,
-				1FB8E772286D8F700040D1BE /* Massage */,
-				1F3000BC286C805F00404B75 /* Provider */,
 				1F8BD6F1286B417700FC9F77 /* Placeholder */,
+				1F3000BC286C805F00404B75 /* Provider */,
+				1FB8E772286D8F700040D1BE /* Massage */,
+				1F8BD6F0286B40F700FC9F77 /* Appointments */,
+				1F9E14DA288AA5CC006D3840 /* Home */,
+				1FB90A762889883700A175A1 /* Profile */,
+				1FD62D532887D58E00176486 /* TabBar */,
+				1F9CE68928755D0C00972CA0 /* TableView */,
 			);
 			path = Components;
 			sourceTree = "<group>";
@@ -171,56 +188,72 @@
 		1F9CE68928755D0C00972CA0 /* TableView */ = {
 			isa = PBXGroup;
 			children = (
-				1F1519C0287DA33600321243 /* PlaceholderViewTableCell.swift */,
-				1FAE0D38287EFE0D005079A2 /* UpcomingApointmentsTableCells */,
-				1F9CE68B28755D4B00972CA0 /* AppointmentsTableCells */,
+				1F9E14DB288AA6DD006D3840 /* TableViewCells */,
 				1F9CE6952876C92500972CA0 /* CollectionView */,
 			);
 			path = TableView;
 			sourceTree = "<group>";
 		};
-		1F9CE68B28755D4B00972CA0 /* AppointmentsTableCells */ = {
+		1F9CE68B28755D4B00972CA0 /* PastAppointmentsSectionTableCell */ = {
 			isa = PBXGroup;
 			children = (
-				1F9CE68C28755E1C00972CA0 /* AppointmentTableViewCell.swift */,
-				1F9CE68E28755E5B00972CA0 /* AppointmentTableCellViewModel.swift */,
-				1F9CE692287568F400972CA0 /* AppointmentCollectionViewTableCell */,
+				1F9CE68C28755E1C00972CA0 /* PastAppointmentTableViewCell.swift */,
+				1F9CE68E28755E5B00972CA0 /* PastAppointmentTableCellViewModel.swift */,
 			);
-			path = AppointmentsTableCells;
-			sourceTree = "<group>";
-		};
-		1F9CE692287568F400972CA0 /* AppointmentCollectionViewTableCell */ = {
-			isa = PBXGroup;
-			children = (
-				1F9CE6902875687700972CA0 /* CollectionTableViewCell.swift */,
-			);
-			path = AppointmentCollectionViewTableCell;
+			path = PastAppointmentsSectionTableCell;
 			sourceTree = "<group>";
 		};
 		1F9CE6952876C92500972CA0 /* CollectionView */ = {
 			isa = PBXGroup;
 			children = (
-				1FAE0D37287EFC28005079A2 /* cells */,
-				1F8BD6F0286B40F700FC9F77 /* Appointments */,
 				1F9CE6982876D74B00972CA0 /* CollectionView.swift */,
+				1FAE0D37287EFC28005079A2 /* CollectionViewCells */,
 			);
 			path = CollectionView;
 			sourceTree = "<group>";
 		};
-		1FAE0D37287EFC28005079A2 /* cells */ = {
+		1F9E14D9288AA5B6006D3840 /* States */ = {
+			isa = PBXGroup;
+			children = (
+				1FB8E779286D9CCA0040D1BE /* States.swift */,
+			);
+			path = States;
+			sourceTree = "<group>";
+		};
+		1F9E14DA288AA5CC006D3840 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				1F9CE6932876BB7100972CA0 /* HomeViewModel.swift */,
+				1F8BD6DC286B2E3600FC9F77 /* HomeViewController.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		1F9E14DB288AA6DD006D3840 /* TableViewCells */ = {
+			isa = PBXGroup;
+			children = (
+				1F9E14DD288AA82B006D3840 /* UpcomingAppointmentSectionTableCell */,
+				1F9CE68B28755D4B00972CA0 /* PastAppointmentsSectionTableCell */,
+			);
+			path = TableViewCells;
+			sourceTree = "<group>";
+		};
+		1F9E14DD288AA82B006D3840 /* UpcomingAppointmentSectionTableCell */ = {
+			isa = PBXGroup;
+			children = (
+				1F9CE6902875687700972CA0 /* CollectionTableViewCell.swift */,
+				1F1519C0287DA33600321243 /* PlaceholderViewTableCell.swift */,
+				1FAE0D39287EFE41005079A2 /* UpcomingAppointmentTableViewCell.swift */,
+			);
+			path = UpcomingAppointmentSectionTableCell;
+			sourceTree = "<group>";
+		};
+		1FAE0D37287EFC28005079A2 /* CollectionViewCells */ = {
 			isa = PBXGroup;
 			children = (
 				1FAE0D3D287EFFD1005079A2 /* UpcomingAppointmentsCollectionViewCell.swift */,
 			);
-			path = cells;
-			sourceTree = "<group>";
-		};
-		1FAE0D38287EFE0D005079A2 /* UpcomingApointmentsTableCells */ = {
-			isa = PBXGroup;
-			children = (
-				1FAE0D39287EFE41005079A2 /* UpcomingAppointmentTableViewCell.swift */,
-			);
-			path = UpcomingApointmentsTableCells;
+			path = CollectionViewCells;
 			sourceTree = "<group>";
 		};
 		1FB8E772286D8F700040D1BE /* Massage */ = {
@@ -241,14 +274,41 @@
 			path = "Api caller";
 			sourceTree = "<group>";
 		};
-		1FD62D532887D58E00176486 /* Tab Bar */ = {
+		1FB90A762889883700A175A1 /* Profile */ = {
 			isa = PBXGroup;
 			children = (
+				1FB90A772889884F00A175A1 /* ProfileViewController.swift */,
+				1FB90A792889886400A175A1 /* ProfileViewModel.swift */,
+				1FB90A7B2889887200A175A1 /* ProfileModel.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		1FD62D532887D58E00176486 /* TabBar */ = {
+			isa = PBXGroup;
+			children = (
+				1F8FB2DD288FE98000E632AE /* CTAViewModel.swift */,
 				1FD62D542887D8A600176486 /* TabBarViewController.swift */,
 				1FD62D582887D96200176486 /* TabBarViewModel.swift */,
-				1FD62D5A2888088C00176486 /* ViewModels.swift */,
 			);
-			path = "Tab Bar";
+			path = TabBar;
+			sourceTree = "<group>";
+		};
+		5D631FAA395098CA80EC8737 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2635AC79C9D50821242011EF /* libPods-Soothe.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		FDF324E49A77BBEF73B41A6E /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				5ED2489A251358A002846BCA /* Pods-Soothe.debug.xcconfig */,
+				8432AEC7E038D8031AAF2042 /* Pods-Soothe.release.xcconfig */,
+			);
+			path = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -258,6 +318,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 1F8BD6EC286B2E3900FC9F77 /* Build configuration list for PBXNativeTarget "Soothe" */;
 			buildPhases = (
+				5F047EFAA51272CD924DD0C0 /* [CP] Check Pods Manifest.lock */,
 				1F8BD6D1286B2E3600FC9F77 /* Sources */,
 				1F8BD6D2286B2E3600FC9F77 /* Frameworks */,
 				1F8BD6D3286B2E3600FC9F77 /* Resources */,
@@ -311,12 +372,38 @@
 			buildActionMask = 2147483647;
 			files = (
 				1F8BD6E8286B2E3900FC9F77 /* LaunchScreen.storyboard in Resources */,
+				1FD027BE288EC2E800DA0F36 /* GoogleService-Info.plist in Resources */,
 				1FB90A712889540600A175A1 /* Localizable.strings in Resources */,
 				1F8BD6E5286B2E3900FC9F77 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		5F047EFAA51272CD924DD0C0 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Soothe-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		1F8BD6D1286B2E3600FC9F77 /* Sources */ = {
@@ -326,8 +413,7 @@
 				1F3000BB286C7FCA00404B75 /* AppointmentModel.swift in Sources */,
 				1F1519C1287DA33600321243 /* PlaceholderViewTableCell.swift in Sources */,
 				1F8BD6F7286B477B00FC9F77 /* PlaceHolderViewModel.swift in Sources */,
-				1F8BD6DD286B2E3600FC9F77 /* ViewController.swift in Sources */,
-				1FD62D5B2888088C00176486 /* ViewModels.swift in Sources */,
+				1F8BD6DD286B2E3600FC9F77 /* HomeViewController.swift in Sources */,
 				1F8BD6F5286B475400FC9F77 /* PlaceHolderView.swift in Sources */,
 				1F9CE6992876D74C00972CA0 /* CollectionView.swift in Sources */,
 				1F3000BE286C80B700404B75 /* ProviderModel.swift in Sources */,
@@ -335,16 +421,20 @@
 				1FB8E776286D90F70040D1BE /* CouplesMassage.swift in Sources */,
 				1FB8E77A286D9CCA0040D1BE /* States.swift in Sources */,
 				1FB8E778286D939E0040D1BE /* SwedishMassage.swift in Sources */,
+				1FB90A7A2889886400A175A1 /* ProfileViewModel.swift in Sources */,
+				1FB90A782889884F00A175A1 /* ProfileViewController.swift in Sources */,
 				1FD62D552887D8A600176486 /* TabBarViewController.swift in Sources */,
+				1FB90A7C2889887200A175A1 /* ProfileModel.swift in Sources */,
 				1FD62D592887D96200176486 /* TabBarViewModel.swift in Sources */,
 				1F3000B9286C7FB500404B75 /* AppointmentViewModel.swift in Sources */,
+				1F8FB2DE288FE98000E632AE /* CTAViewModel.swift in Sources */,
 				1F3000C2286C812600404B75 /* ProviderViewModel.swift in Sources */,
 				1F9CE6912875687700972CA0 /* CollectionTableViewCell.swift in Sources */,
 				1F3000C0286C80D100404B75 /* ProviderView.swift in Sources */,
-				1F9CE68D28755E1C00972CA0 /* AppointmentTableViewCell.swift in Sources */,
-				1F9CE6942876BB7200972CA0 /* ViewModel.swift in Sources */,
+				1F9CE68D28755E1C00972CA0 /* PastAppointmentTableViewCell.swift in Sources */,
+				1F9CE6942876BB7200972CA0 /* HomeViewModel.swift in Sources */,
 				1F8BD6E3286B2E3600FC9F77 /* Soothe.xcdatamodeld in Sources */,
-				1F9CE68F28755E5B00972CA0 /* AppointmentTableCellViewModel.swift in Sources */,
+				1F9CE68F28755E5B00972CA0 /* PastAppointmentTableCellViewModel.swift in Sources */,
 				1F8BD6D9286B2E3600FC9F77 /* AppDelegate.swift in Sources */,
 				1FAE0D3A287EFE41005079A2 /* UpcomingAppointmentTableViewCell.swift in Sources */,
 				1FB8E774286D8FD50040D1BE /* Massage.swift in Sources */,
@@ -500,6 +590,7 @@
 		};
 		1F8BD6ED286B2E3900FC9F77 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5ED2489A251358A002846BCA /* Pods-Soothe.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -527,6 +618,7 @@
 		};
 		1F8BD6EE286B2E3900FC9F77 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8432AEC7E038D8031AAF2042 /* Pods-Soothe.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;

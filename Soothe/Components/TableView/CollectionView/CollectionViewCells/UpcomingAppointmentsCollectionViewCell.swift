@@ -15,10 +15,10 @@ class UpcomingAppointmentsCollectionViewCell: UICollectionViewCell {
         }
     }
     private lazy var appointmentView : AppointmentView = {
-      var view = AppointmentView()
-      view.frame = contentView.bounds
-      return view
-   }()
+        var view = AppointmentView()
+        view.frame = contentView.bounds
+        return view
+    }()
     override init(frame: CGRect) {
         super.init(frame: frame)
         setupView()

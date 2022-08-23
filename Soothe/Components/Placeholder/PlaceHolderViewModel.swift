@@ -22,7 +22,8 @@ class PlaceholderViewModel{
     var underline : String{
         return model.underline
     }
-     func buttonTap(){
-         self.ishidden = true;
-    }
+    func buttonTap(){
+        self.ishidden = true;
+        }
 }
+

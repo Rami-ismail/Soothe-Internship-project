@@ -1,6 +1,3 @@
-"API_CALLER_ERROR_InvalidURL" = "Invalid URL";
-"API_CALLER_ERROR_Unexpectedstatuscode" = "Unexpected status code";
-"API_CALLER_ERROR_Unknownerror" = "Unknown error";
 "PlaceholderView_BUTTONTEXT" = "Book now";
 "Placeholder_headline" = "Nothing on the books...yet";
 "Placeholder_underline" = "Wellness and beauty treatments are just a few taps away";
@@ -16,3 +13,4 @@
 "With_Keyword" = " with ";
 "And_Keyword" = " and ";
 "TabBar_HomeTab_Name" = "Home";
+"TabBar_ProfileTab_Name" = "Profile";
